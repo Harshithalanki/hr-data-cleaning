@@ -1,0 +1,1001 @@
+employee_id,name,age,gender,department,job_role,city,education,years_experience,join_date,monthly_salary,performance_rating,job_satisfaction,overtime,attrition,email
+EMP0050,Kavya Gupta,28,Female,Sales,Sales Manager,Mumbai,High School,4,2018-10-08,68000,4,1,Yes,No,kavya.gupta0050@company.com
+EMP0526,Neha Iyer,31,Female,HR,Recruiter,Pune,Master's,10,2024-11-02,46000,1,1,No,No,neha.iyer0526@company.com
+EMP0120,Lakshmi Mehta,41,Male,HR,HR Manager,Hyderabad,High School,0,2020-12-21,68000,4,1,No,No,lakshmi.mehta0120@company.com
+EMP0630,Arjun Yadav,32,Male,Finance,Finance Manager,Pune,Bachelor's,0,2019-05-18,62000,3,4,No,No,arjun.yadav0630@company.com
+EMP0187,Isha Rao,21,Male,HR,HR Executive,Delhi,Master's,0,2018-09-16,37000,3,2,Yes,No,isha.rao0187@company.com
+EMP0692,Priya Patel,32,Male,Operations,Operations Executive,Kolkata,Bachelor's,11,2016-09-23,70000,4,4,Yes,No,priya.patel0692@company.com
+EMP0474,Aditya Das,27,Female,Sales,Sales Manager,Pune,Master's,6,2022-05-05,86000,1,1,No,No,aditya.das0474@company.com
+EMP0423,Karthik Joshi,33,Female,Operations,Operations Executive,Mumbai,Master's,2,2020-04-21,81000,4,3,No,No,karthik.joshi0423@company.com
+EMP0028,Pooja Iyer,45,Male,HR,HR Manager,Pune,Master's,4,2018-03-13,36500,1,2,No,No,pooja.iyer0028@company.com
+EMP0816,Neha Reddy,46,Female,Operations,Operations Manager,Hyderabad,PhD,13,2024-10-11,40500,5,4,Yes,No,neha.reddy0816@company.com
+EMP0109,Priya Chowdary,45,Female,Finance,Financial Analyst,Hyderabad,High School,3,2024-12-16,54000,3,4,No,No,priya.chowdary0109@company.com
+EMP0608,Rohan Chowdary,26,Female,Finance,Financial Analyst,Mumbai,Master's,0,2018-06-30,93500,1,1,Yes,No,rohan.chowdary0608@company.com
+EMP0086,Priya Das,31,Female,IT,IT Manager,Pune,PhD,3,2022-04-15,49500,5,1,Yes,No,priya.das0086@company.com
+EMP0593,Kavya Kumar,42,Female,Operations,Logistics Coordinator,Bengaluru,High School,0,2016-04-23,46500,3,1,Yes,No,kavya.kumar0593@company.com
+EMP0916,Anil Chowdary,35,Female,Sales,Sales Manager,Chennai,Bachelor's,6,2019-07-18,30000,3,2,Yes,Yes,anil.chowdary0916@company.com
+EMP0182,Siddharth Kumar,24,Male,HR,HR Executive,Pune,Bachelor's,3,2021-11-26,70000,2,1,Yes,No,siddharth.kumar0182@company.com
+EMP0155,Arjun Sharma,42,Male,Finance,Financial Analyst,Hyderabad,PhD,21,2022-04-14,58500,5,1,No,Yes,arjun.sharma0155@company.com
+EMP0416,Divya Mehta,36,Male,HR,HR Executive,Kolkata,Unknown,1,2017-04-10,75500,1,1,No,No,divya.mehta0416@company.com
+EMP0553,Harshitha Naidu,27,Female,Sales,Sales Manager,Bengaluru,Master's,6,2022-09-24,78000,4,1,Yes,No,harshitha.naidu0553@company.com
+EMP0369,Divya Iyer,34,Female,Marketing,Marketing Executive,Kolkata,Master's,6,2023-09-04,95000,1,3,Yes,No,divya.iyer0369@company.com
+EMP0134,Lakshmi Verma,21,Female,Marketing,Marketing Manager,Kolkata,Bachelor's,0,2024-05-13,81500,5,4,Yes,No,lakshmi.verma0134@company.com
+EMP0748,Siddharth Rao,34,Male,Sales,Sales Executive,Bengaluru,Bachelor's,4,2017-03-21,43000,2,2,Yes,No,siddharth.rao0748@company.com
+EMP0670,Arjun Mehta,30,Male,Operations,Logistics Coordinator,Hyderabad,PhD,0,2016-06-21,50000,4,4,No,No,arjun.mehta0670@company.com
+EMP0007,Kavya Rao,24,Male,Marketing,Marketing Manager,Pune,Master's,2,2017-09-29,41000,1,2,Yes,No,kavya.rao0007@company.com
+EMP0950,Aditya Nair,38,Female,IT,System Administrator,Chennai,High School,1,2023-06-15,106500,4,3,No,No,aditya.nair0950@company.com
+EMP0962,Rahul Iyer,44,Male,Operations,Operations Manager,Unknown,Bachelor's,7,2023-03-18,89500,5,3,No,No,rahul.iyer0962@company.com
+EMP0594,Ananya Singh,37,Male,Marketing,Marketing Manager,Delhi,PhD,10,2017-06-28,84500,1,4,Yes,No,ananya.singh0594@company.com
+EMP0936,Meera Reddy,23,Female,Finance,Accountant,Pune,High School,2,2020-07-04,102500,2,4,No,No,meera.reddy0936@company.com
+EMP0150,Harshitha Mehta,34,Female,Finance,Financial Analyst,Kolkata,High School,7,2017-02-04,77000,3,1,No,No,harshitha.mehta0150@company.com
+EMP0263,Siddharth Rao,33,Male,IT,IT Manager,Mumbai,Master's,0,2018-07-12,134500,1,3,Yes,No,siddharth.rao0263@company.com
+EMP0299,Aditya Nair,32,Female,IT,System Administrator,Delhi,Master's,6,2016-11-18,116000,2,2,Yes,No,aditya.nair0299@company.com
+EMP0260,Aditya Kumar,28,Female,Sales,Sales Manager,Delhi,High School,7,2022-10-13,33500,1,3,No,No,aditya.kumar0260@company.com
+EMP0136,Isha Kumar,31,Male,Marketing,Content Strategist,Bengaluru,PhD,3,2023-06-09,82000,2,3,No,No,isha.kumar0136@company.com
+EMP0355,Ramesh Kumar,22,Male,Operations,Operations Manager,Bengaluru,Master's,1,2016-04-12,65000,3,3,Yes,No,ramesh.kumar0355@company.com
+EMP0911,Kavya Reddy,21,Male,Sales,Sales Manager,Hyderabad,PhD,0,2019-03-20,35000,1,3,No,No,kavya.reddy0911@company.com
+EMP0256,Isha Sharma,24,Male,Operations,Operations Executive,Kolkata,Bachelor's,3,2015-07-08,31500,4,4,Yes,No,isha.sharma0256@company.com
+EMP0583,Harshitha Naidu,28,Female,Sales,Sales Executive,Pune,Master's,5,2019-03-08,47000,4,3,Yes,No,harshitha.naidu0583@company.com
+EMP0766,Rahul Reddy,21,Female,Operations,Logistics Coordinator,Bengaluru,Bachelor's,0,2020-06-24,26500,2,3,Yes,No,rahul.reddy0766@company.com
+EMP0389,Siddharth Reddy,45,Female,IT,Software Engineer,Bengaluru,Bachelor's,4,2017-06-15,131000,1,2,No,Yes,siddharth.reddy0389@company.com
+EMP0942,Ananya Nair,32,Male,Finance,Financial Analyst,Chennai,PhD,3,2019-10-02,85500,4,2,No,No,ananya.nair0942@company.com
+EMP0095,Ananya Gupta,37,Female,Marketing,Content Strategist,Kolkata,PhD,3,2020-12-14,65000,3,3,Yes,No,ananya.gupta0095@company.com
+EMP0738,Aditya Naidu,30,Male,Sales,Sales Manager,Chennai,High School,2,2021-11-06,54000,3,4,No,No,aditya.naidu0738@company.com
+EMP0356,Anil Joshi,38,Male,Sales,Sales Executive,Bengaluru,Bachelor's,9,2020-07-09,34000,2,1,No,Yes,anil.joshi0356@company.com
+EMP0081,Rohan Das,37,Male,Finance,Financial Analyst,Chennai,Bachelor's,12,2017-09-25,73500,1,3,No,No,rohan.das0081@company.com
+EMP0572,Sneha Patel,26,Female,HR,Recruiter,Pune,Bachelor's,4,2020-02-07,38000,3,3,Yes,No,sneha.patel0572@company.com
+EMP0208,Harshitha Kumar,37,Male,HR,HR Executive,Unknown,Unknown,2,2023-04-26,34500,5,3,No,No,harshitha.kumar0208@company.com
+EMP0340,Anil Patel,29,Female,Operations,Logistics Coordinator,Kolkata,High School,8,2018-01-10,68500,5,1,No,No,anil.patel0340@company.com
+EMP0196,Vivaan Reddy,44,Female,Finance,Financial Analyst,Delhi,Master's,5,2022-11-08,40000,4,2,Yes,No,vivaan.reddy0196@company.com
+EMP0203,Neha Gupta,35,Female,IT,System Administrator,Chennai,PhD,0,2015-09-07,106500,3,3,No,No,neha.gupta0203@company.com
+EMP0703,Meera Reddy,21,Male,Finance,Accountant,Delhi,PhD,0,2016-08-23,95000,2,4,Yes,No,meera.reddy0703@company.com
+EMP0079,Suresh Kumar,35,Male,Finance,Finance Manager,Bengaluru,Unknown,7,2020-06-08,45000,5,4,Yes,No,suresh.kumar0079@company.com
+EMP0965,Suresh Iyer,29,Female,HR,HR Executive,Pune,High School,2,2023-10-24,39500,3,2,No,No,suresh.iyer0965@company.com
+EMP0243,Karthik Iyer,36,Male,IT,System Administrator,Pune,Bachelor's,7,2024-06-25,94500,3,1,Yes,Yes,karthik.iyer0243@company.com
+EMP0042,Suresh Nair,32,Male,Operations,Operations Executive,Kolkata,Bachelor's,5,2018-03-08,61000,3,2,Yes,No,suresh.nair0042@company.com
+EMP0192,Ramesh Singh,34,Male,Operations,Logistics Coordinator,Pune,High School,0,2020-04-12,78000,5,4,No,No,ramesh.singh0192@company.com
+EMP0758,Diya Reddy,32,Female,IT,Software Engineer,Unknown,High School,2,2019-01-10,148000,1,1,No,No,diya.reddy0758@company.com
+EMP0931,Neha Das,34,Female,Operations,Operations Executive,Kolkata,Bachelor's,5,2020-08-27,33000,3,2,Yes,Yes,neha.das0931@company.com
+EMP0105,Meera Naidu,44,Male,HR,HR Manager,Hyderabad,PhD,4,2015-08-03,35000,3,1,No,No,meera.naidu0105@company.com
+EMP0269,Arjun Chowdary,38,Male,Sales,Sales Executive,Bengaluru,Bachelor's,10,2015-12-20,85000,1,1,Yes,No,arjun.chowdary0269@company.com
+EMP0823,Ramesh Yadav,38,Female,Sales,Account Executive,Kolkata,PhD,4,2019-05-26,46500,4,1,No,No,ramesh.yadav0823@company.com
+EMP0035,Siddharth Kumar,27,Male,Finance,Financial Analyst,Pune,Bachelor's,1,2018-06-04,104500,4,3,No,No,siddharth.kumar0035@company.com
+EMP0552,Kavya Sharma,37,Female,IT,Data Analyst,Hyderabad,PhD,0,2022-11-07,79500,4,1,Yes,No,kavya.sharma0552@company.com
+EMP0036,Kavya Nair,30,Male,Sales,Sales Manager,Delhi,Master's,9,2018-12-09,66500,2,3,Yes,No,kavya.nair0036@company.com
+EMP0699,Lakshmi Nair,41,Male,HR,HR Executive,Delhi,High School,4,2020-09-26,59000,5,3,Yes,No,lakshmi.nair0699@company.com
+EMP0102,Divya Sharma,39,Male,Sales,Account Executive,Kolkata,Master's,4,2017-05-18,66500,2,2,Yes,No,divya.sharma0102@company.com
+EMP0365,Siddharth Das,45,Male,Marketing,Marketing Manager,Chennai,Master's,6,2023-04-17,69000,1,4,No,No,siddharth.das0365@company.com
+EMP0453,Neha Das,46,Female,Sales,Sales Manager,Chennai,Master's,5,2017-02-23,54000,1,3,Yes,No,neha.das0453@company.com
+EMP0481,Arjun Gupta,26,Female,Sales,Account Executive,Kolkata,Bachelor's,3,2020-12-23,86500,1,3,No,No,arjun.gupta0481@company.com
+EMP0245,Suresh Gupta,45,Male,HR,HR Manager,Hyderabad,Master's,16,2022-02-16,58500,2,2,No,No,suresh.gupta0245@company.com
+EMP0554,Diya Singh,40,Male,IT,System Administrator,Chennai,High School,5,2015-11-26,140500,4,2,No,No,diya.singh0554@company.com
+EMP0756,Diya Chowdary,30,Female,IT,Software Engineer,Mumbai,High School,3,2016-07-04,130000,4,3,No,No,diya.chowdary0756@company.com
+EMP0807,Vivaan Naidu,33,Male,IT,Software Engineer,Chennai,Unknown,3,2022-06-18,109500,4,3,No,No,vivaan.naidu0807@company.com
+EMP0429,Vijay Kumar,30,Female,HR,HR Executive,Pune,High School,1,2024-07-30,29000,2,2,No,Yes,vijay.kumar0429@company.com
+EMP0710,Lakshmi Chowdary,33,Female,Operations,Logistics Coordinator,Pune,PhD,12,2016-06-27,78000,2,3,Yes,No,lakshmi.chowdary0710@company.com
+EMP0857,Rohan Nair,30,Female,Marketing,Content Strategist,Bengaluru,PhD,0,2023-12-21,77500,2,1,Yes,No,rohan.nair0857@company.com
+EMP0839,Arjun Naidu,36,Female,Sales,Account Executive,Delhi,Master's,2,2017-10-10,30000,1,3,No,No,arjun.naidu0839@company.com
+EMP0855,Aarav Mehta,38,Male,HR,HR Executive,Delhi,Bachelor's,6,2018-12-19,70500,3,1,Yes,No,aarav.mehta0855@company.com
+EMP0018,Neha Yadav,27,Male,Marketing,Marketing Executive,Kolkata,Unknown,1,2023-02-10,95000,4,2,Yes,No,neha.yadav0018@company.com
+EMP0229,Rahul Chowdary,35,Male,Operations,Logistics Coordinator,Mumbai,Master's,5,2020-07-23,66500,3,4,No,No,rahul.chowdary0229@company.com
+EMP0564,Diya Joshi,42,Female,HR,HR Executive,Pune,Bachelor's,21,2022-12-04,56000,2,2,No,No,diya.joshi0564@company.com
+EMP0834,Lakshmi Iyer,33,Female,Operations,Operations Executive,Mumbai,PhD,0,2017-10-14,46000,3,3,Yes,No,lakshmi.iyer0834@company.com
+EMP0492,Lakshmi Gupta,32,Female,Marketing,Marketing Manager,Chennai,PhD,1,2019-04-23,80500,1,2,No,No,lakshmi.gupta0492@company.com
+EMP0485,Aarav Rao,28,Female,HR,HR Executive,Mumbai,Bachelor's,1,2017-07-15,29500,2,1,Yes,No,aarav.rao0485@company.com
+EMP0066,Isha Nair,36,Male,Sales,Account Executive,Delhi,Master's,0,2018-03-10,55500,4,1,Yes,No,isha.nair0066@company.com
+EMP0977,Ramesh Sharma,34,Male,Finance,Financial Analyst,Bengaluru,Bachelor's,1,2015-01-21,71500,3,3,Yes,No,ramesh.sharma0977@company.com
+EMP0588,Diya Verma,29,Male,HR,HR Manager,Bengaluru,Master's,8,2017-07-17,55500,4,2,Yes,No,diya.verma0588@company.com
+EMP0404,Anil Das,28,Male,IT,System Administrator,Kolkata,High School,4,2021-06-24,81000,2,4,Yes,No,anil.das0404@company.com
+EMP0015,Lakshmi Joshi,38,Male,Operations,Operations Manager,Chennai,Bachelor's,0,2021-03-01,36500,3,4,No,No,lakshmi.joshi0015@company.com
+EMP0307,Pooja Das,36,Male,Finance,Finance Manager,Bengaluru,PhD,1,2017-12-21,42500,3,2,No,No,pooja.das0307@company.com
+EMP0176,Kavya Patel,38,Male,Marketing,Marketing Manager,Delhi,High School,0,2023-02-01,73000,2,1,No,Yes,kavya.patel0176@company.com
+EMP0764,Divya Das,31,Female,HR,HR Manager,Mumbai,PhD,10,2021-05-16,63500,1,4,Yes,No,divya.das0764@company.com
+EMP0190,Ramesh Naidu,35,Female,Operations,Operations Manager,Bengaluru,Bachelor's,0,2022-10-08,41500,3,3,Yes,No,ramesh.naidu0190@company.com
+EMP0149,Vivaan Nair,26,Female,Sales,Account Executive,Delhi,Master's,5,2017-02-21,43500,4,4,No,No,vivaan.nair0149@company.com
+EMP0420,Ananya Gupta,21,Female,Marketing,Marketing Executive,Mumbai,Master's,0,2018-08-25,55000,4,3,No,No,ananya.gupta0420@company.com
+EMP0350,Pooja Verma,37,Male,IT,IT Manager,Bengaluru,Bachelor's,5,2016-08-31,140500,5,4,No,No,pooja.verma0350@company.com
+EMP0828,Karthik Das,45,Male,Finance,Financial Analyst,Kolkata,PhD,0,2022-09-18,80250,4,3,No,No,karthik.das0828@company.com
+EMP0202,Vijay Nair,26,Female,HR,Recruiter,Mumbai,Master's,0,2018-03-30,41000,2,2,No,No,vijay.nair0202@company.com
+EMP0091,Rahul Das,33,Female,Operations,Operations Manager,Delhi,Bachelor's,4,2020-02-15,84000,4,3,No,No,rahul.das0091@company.com
+EMP0424,Anil Gupta,22,Male,Marketing,Marketing Manager,Mumbai,Master's,1,2015-07-15,57500,4,1,No,No,anil.gupta0424@company.com
+EMP0482,Suresh Rao,46,Male,Finance,Financial Analyst,Kolkata,Bachelor's,7,2019-12-20,98000,1,2,Yes,No,suresh.rao0482@company.com
+EMP0770,Neha Yadav,39,Female,Marketing,Marketing Executive,Hyderabad,High School,0,2020-11-23,53000,1,3,No,No,neha.yadav0770@company.com
+EMP0435,Harshitha Iyer,41,Male,Marketing,Marketing Executive,Kolkata,PhD,1,2022-09-18,94500,3,2,Yes,No,harshitha.iyer0435@company.com
+EMP0121,Kavya Joshi,43,Female,Sales,Sales Manager,Delhi,PhD,2,2021-06-16,52500,1,3,Yes,No,kavya.joshi0121@company.com
+EMP0336,Meera Patel,28,Female,Operations,Logistics Coordinator,Hyderabad,Master's,7,2021-09-08,61500,2,2,No,No,meera.patel0336@company.com
+EMP0725,Ramesh Gupta,41,Female,Marketing,Content Strategist,Chennai,PhD,2,2015-01-18,93000,4,1,Yes,No,ramesh.gupta0725@company.com
+EMP0242,Ananya Yadav,34,Female,IT,System Administrator,Chennai,PhD,13,2017-03-18,94500,5,4,Yes,No,ananya.yadav0242@company.com
+EMP0662,Karthik Verma,34,Female,Sales,Sales Executive,Bengaluru,Bachelor's,9,2016-08-31,28500,4,4,Yes,No,karthik.verma0662@company.com
+EMP0528,Suresh Nair,21,Female,HR,HR Manager,Hyderabad,PhD,0,2022-11-16,61500,4,2,Yes,Yes,suresh.nair0528@company.com
+EMP0722,Rahul Iyer,27,Male,Operations,Operations Manager,Mumbai,High School,6,2018-12-10,83500,3,1,No,No,rahul.iyer0722@company.com
+EMP0574,Karthik Gupta,36,Male,IT,Data Analyst,Delhi,PhD,4,2024-12-09,75000,5,4,Yes,Yes,karthik.gupta0574@company.com
+EMP0726,Isha Naidu,42,Female,Marketing,Marketing Executive,Kolkata,PhD,3,2024-05-01,87000,5,3,No,Yes,isha.naidu0726@company.com
+EMP0928,Meera Kumar,25,Male,Operations,Operations Manager,Hyderabad,High School,3,2018-06-13,83500,1,1,Yes,No,meera.kumar0928@company.com
+EMP0014,Aditya Reddy,33,Female,HR,HR Executive,Kolkata,High School,2,2017-09-13,78000,3,2,Yes,No,aditya.reddy0014@company.com
+EMP0542,Anil Das,26,Female,Operations,Logistics Coordinator,Bengaluru,Bachelor's,4,2017-08-15,65000,5,4,Yes,No,anil.das0542@company.com
+EMP0847,Rohan Yadav,21,Female,Finance,Finance Manager,Chennai,High School,0,2020-09-14,114000,4,1,Yes,No,rohan.yadav0847@company.com
+EMP0858,Aarav Kumar,32,Male,Sales,Sales Executive,Pune,Master's,11,2016-09-29,47000,4,1,No,No,aarav.kumar0858@company.com
+EMP0890,Siddharth Das,25,Male,Marketing,Marketing Manager,Chennai,PhD,2,2020-07-10,67000,5,2,Yes,No,siddharth.das0890@company.com
+EMP0844,Karthik Chowdary,49,Female,Operations,Logistics Coordinator,Kolkata,PhD,4,2019-09-10,74000,5,3,No,No,karthik.chowdary0844@company.com
+EMP0538,Ananya Sharma,41,Male,IT,Data Analyst,Chennai,Bachelor's,1,2021-11-27,73500,5,2,No,No,ananya.sharma0538@company.com
+EMP0833,Vivaan Reddy,32,Male,Sales,Account Executive,Chennai,Master's,8,2017-11-17,80000,3,2,No,No,vivaan.reddy0833@company.com
+EMP0494,Rahul Sharma,21,Female,Operations,Operations Executive,Delhi,PhD,0,2016-04-26,87500,4,4,Yes,No,rahul.sharma0494@company.com
+EMP0480,Lakshmi Patel,50,Female,HR,HR Manager,Kolkata,Bachelor's,3,2022-09-21,68000,5,2,No,No,lakshmi.patel0480@company.com
+EMP0524,Arjun Das,42,Female,HR,HR Manager,Hyderabad,High School,4,2019-07-21,31500,1,2,Yes,No,arjun.das0524@company.com
+EMP0706,Pooja Mehta,34,Male,Finance,Financial Analyst,Unknown,PhD,5,2015-05-14,98000,1,1,No,No,pooja.mehta0706@company.com
+EMP0060,Divya Rao,35,Male,IT,System Administrator,Chennai,Bachelor's,1,2018-10-26,73500,1,2,No,No,divya.rao0060@company.com
+EMP0893,Aarav Joshi,26,Female,Operations,Logistics Coordinator,Delhi,High School,5,2016-08-09,51000,5,1,No,No,aarav.joshi0893@company.com
+EMP0709,Meera Yadav,31,Female,Marketing,Content Strategist,Chennai,Unknown,0,2015-10-04,90500,3,4,No,No,meera.yadav0709@company.com
+EMP0701,Isha Nair,27,Male,Finance,Financial Analyst,Kolkata,Bachelor's,3,2021-06-02,97500,3,3,No,No,isha.nair0701@company.com
+EMP0728,Diya Kumar,39,Male,HR,HR Executive,Hyderabad,Master's,6,2024-02-26,62500,1,3,No,No,diya.kumar0728@company.com
+EMP0544,Suresh Das,34,Female,IT,System Administrator,Kolkata,Bachelor's,13,2023-12-31,51500,5,2,No,No,suresh.das0544@company.com
+EMP0997,Harshitha Nair,53,Male,Operations,Operations Executive,Kolkata,Bachelor's,5,2020-08-07,90000,1,2,No,No,harshitha.nair0997@company.com
+EMP0004,Ananya Verma,39,Female,Sales,Sales Manager,Chennai,High School,10,2024-07-03,47000,4,1,No,No,ananya.verma0004@company.com
+EMP0623,Pooja Sharma,33,Male,Marketing,Content Strategist,Hyderabad,High School,9,2024-01-29,64750,4,4,No,No,pooja.sharma0623@company.com
+EMP0609,Diya Patel,21,Male,HR,Recruiter,Mumbai,High School,0,2016-08-06,67000,4,1,Yes,No,diya.patel0609@company.com
+EMP0342,Harshitha Nair,49,Male,Marketing,Content Strategist,Delhi,High School,2,2017-04-30,78000,1,1,No,No,harshitha.nair0342@company.com
+EMP0714,Vivaan Yadav,35,Male,Marketing,Marketing Manager,Bengaluru,Unknown,13,2018-08-05,58000,2,4,Yes,Yes,vivaan.yadav0714@company.com
+EMP0944,Sneha Kumar,30,Male,HR,HR Manager,Mumbai,Master's,9,2019-10-25,73000,3,2,No,Yes,sneha.kumar0944@company.com
+EMP0181,Suresh Rao,32,Female,IT,Software Engineer,Mumbai,Bachelor's,1,2018-11-19,150500,5,3,No,No,suresh.rao0181@company.com
+EMP0201,Vivaan Kumar,28,Male,Finance,Finance Manager,Hyderabad,PhD,1,2022-07-15,94500,2,2,Yes,No,vivaan.kumar0201@company.com
+EMP0475,Lakshmi Naidu,27,Female,Operations,Operations Manager,Hyderabad,High School,5,2017-08-04,93500,2,2,No,No,lakshmi.naidu0475@company.com
+EMP0659,Ananya Gupta,39,Female,HR,Recruiter,Bengaluru,PhD,7,2015-06-18,61000,2,1,No,No,ananya.gupta0659@company.com
+EMP0195,Diya Sharma,32,Female,Marketing,Marketing Executive,Bengaluru,High School,0,2021-04-07,62000,2,1,Yes,No,diya.sharma0195@company.com
+EMP0003,Ananya Patel,45,Male,Sales,Sales Executive,Kolkata,Master's,0,2022-10-30,54000,1,1,No,No,ananya.patel0003@company.com
+EMP0458,Isha Mehta,33,Female,Operations,Operations Executive,Chennai,Master's,10,2020-12-26,94500,3,4,No,No,isha.mehta0458@company.com
+EMP0157,Priya Mehta,32,Male,Operations,Operations Manager,Chennai,Master's,3,2015-12-26,81500,3,2,Yes,No,priya.mehta0157@company.com
+EMP0143,Divya Chowdary,34,Male,Sales,Sales Executive,Delhi,PhD,0,2019-09-16,66500,5,1,Yes,No,divya.chowdary0143@company.com
+EMP0795,Aditya Nair,30,Male,IT,IT Manager,Pune,Unknown,9,2021-04-21,112500,2,2,Yes,Yes,aditya.nair0795@company.com
+EMP0614,Arjun Gupta,22,Female,IT,Data Analyst,Hyderabad,PhD,1,2019-12-06,120500,2,2,No,No,arjun.gupta0614@company.com
+EMP0434,Rohan Iyer,35,Male,Finance,Financial Analyst,Delhi,Bachelor's,4,2019-02-07,70000,3,3,No,No,rohan.iyer0434@company.com
+EMP0396,Aditya Singh,40,Female,Operations,Logistics Coordinator,Chennai,PhD,0,2022-06-03,82000,4,2,Yes,No,aditya.singh0396@company.com
+EMP0978,Vijay Singh,56,Female,Sales,Account Executive,Chennai,High School,6,2018-01-13,34000,3,2,Yes,No,vijay.singh0978@company.com
+EMP0074,Aditya Kumar,32,Male,Operations,Operations Manager,Kolkata,Master's,2,2021-10-08,42500,5,1,Yes,No,aditya.kumar0074@company.com
+EMP0118,Neha Yadav,33,Female,Finance,Accountant,Delhi,Bachelor's,2,2018-03-06,80250,4,1,Yes,No,neha.yadav0118@company.com
+EMP0888,Ananya Patel,23,Male,Sales,Account Executive,Bengaluru,Bachelor's,2,2019-10-17,87000,2,4,No,No,ananya.patel0888@company.com
+EMP0555,Sneha Yadav,37,Male,Operations,Operations Manager,Pune,PhD,0,2016-03-13,69000,2,2,Yes,No,sneha.yadav0555@company.com
+EMP0112,Sneha Naidu,28,Male,Operations,Operations Executive,Mumbai,PhD,7,2018-03-24,67000,2,1,No,Yes,sneha.naidu0112@company.com
+EMP0006,Sneha Gupta,29,Female,Sales,Sales Manager,Bengaluru,Bachelor's,3,2018-02-12,54000,3,1,Yes,No,sneha.gupta0006@company.com
+EMP0415,Vijay Singh,27,Female,HR,Recruiter,Pune,Bachelor's,6,2018-01-07,38000,2,2,No,No,vijay.singh0415@company.com
+EMP0438,Isha Chowdary,48,Female,HR,HR Executive,Pune,PhD,7,2018-04-01,34000,2,3,Yes,No,isha.chowdary0438@company.com
+EMP0294,Harshitha Sharma,41,Female,HR,Recruiter,Chennai,Bachelor's,6,2017-06-15,29000,2,3,Yes,No,harshitha.sharma0294@company.com
+EMP0953,Anil Das,38,Female,Sales,Sales Manager,Pune,Bachelor's,6,2015-11-04,42000,2,4,Yes,Yes,anil.das0953@company.com
+EMP0431,Kavya Iyer,38,Male,IT,Data Analyst,Mumbai,Master's,2,2015-12-12,118500,4,2,Yes,No,kavya.iyer0431@company.com
+EMP0606,Meera Nair,31,Male,Marketing,Content Strategist,Delhi,Bachelor's,10,2019-03-08,84500,2,2,Yes,No,meera.nair0606@company.com
+EMP0510,Rahul Reddy,32,Female,Sales,Sales Manager,Chennai,High School,0,2023-10-21,27000,4,2,Yes,No,rahul.reddy0510@company.com
+EMP0009,Pooja Rao,33,Female,IT,Data Analyst,Chennai,PhD,5,2017-10-07,129000,3,2,Yes,Yes,pooja.rao0009@company.com
+EMP0808,Sneha Nair,37,Female,Finance,Financial Analyst,Kolkata,Bachelor's,1,2021-10-11,71500,3,4,No,No,sneha.nair0808@company.com
+EMP0057,Meera Mehta,35,Female,Sales,Sales Manager,Pune,Bachelor's,2,2024-03-22,56500,4,2,No,No,meera.mehta0057@company.com
+EMP0275,Diya Iyer,27,Female,Finance,Accountant,Delhi,PhD,5,2024-11-01,74500,1,3,Yes,No,diya.iyer0275@company.com
+EMP0373,Rahul Nair,32,Male,Finance,Accountant,Delhi,Bachelor's,11,2018-04-29,111000,5,1,Yes,No,rahul.nair0373@company.com
+EMP0636,Ramesh Iyer,39,Female,Finance,Accountant,Hyderabad,Master's,9,2017-09-11,47500,1,2,No,No,ramesh.iyer0636@company.com
+EMP0976,Aarav Chowdary,21,Male,Finance,Financial Analyst,Mumbai,Master's,0,2015-09-22,102500,5,1,Yes,No,aarav.chowdary0976@company.com
+EMP0085,Aarav Patel,26,Female,Finance,Accountant,Kolkata,Bachelor's,5,2020-11-24,112000,3,4,No,Yes,aarav.patel0085@company.com
+EMP0314,Divya Yadav,30,Male,IT,IT Manager,Mumbai,Master's,2,2022-05-06,98000,4,2,No,No,divya.yadav0314@company.com
+EMP0160,Suresh Reddy,33,Female,Marketing,Marketing Executive,Hyderabad,Master's,11,2016-05-28,98000,2,2,Yes,No,suresh.reddy0160@company.com
+EMP0450,Suresh Das,34,Male,Marketing,Content Strategist,Delhi,Master's,2,2020-02-03,30000,5,2,No,No,suresh.das0450@company.com
+EMP0126,Suresh Iyer,33,Female,HR,HR Manager,Chennai,High School,2,2015-10-07,54500,3,1,No,No,suresh.iyer0126@company.com
+EMP0971,Suresh Sharma,33,Male,Sales,Sales Manager,Hyderabad,Bachelor's,3,2022-09-09,58500,2,3,No,No,suresh.sharma0971@company.com
+EMP0913,Divya Yadav,38,Male,Finance,Financial Analyst,Pune,PhD,6,2015-09-22,61500,1,3,No,No,divya.yadav0913@company.com
+EMP0578,Anil Chowdary,30,Male,Sales,Sales Manager,Hyderabad,PhD,3,2022-07-03,44500,2,4,Yes,No,anil.chowdary0578@company.com
+EMP0613,Rahul Iyer,33,Male,Marketing,Marketing Executive,Kolkata,High School,1,2020-12-06,45000,1,2,No,No,rahul.iyer0613@company.com
+EMP0302,Karthik Das,40,Male,IT,System Administrator,Pune,High School,2,2016-03-04,106500,3,1,No,Yes,karthik.das0302@company.com
+EMP0819,Neha Kumar,31,Male,Operations,Operations Executive,Hyderabad,High School,4,2020-10-29,71000,5,4,No,No,neha.kumar0819@company.com
+EMP0998,Arjun Verma,24,Male,Finance,Accountant,Hyderabad,Master's,1,2015-09-11,87000,5,1,Yes,Yes,arjun.verma0998@company.com
+EMP0268,Rahul Patel,36,Female,Sales,Sales Manager,Bengaluru,High School,0,2015-11-20,58000,3,4,Yes,No,rahul.patel0268@company.com
+EMP0217,Aditya Verma,35,Male,Operations,Operations Executive,Hyderabad,PhD,14,2018-05-13,72500,4,4,Yes,No,aditya.verma0217@company.com
+EMP0224,Suresh Patel,33,Female,IT,Data Analyst,Bengaluru,Master's,3,2019-04-06,125000,1,1,Yes,No,suresh.patel0224@company.com
+EMP0082,Vijay Iyer,37,Female,IT,System Administrator,Kolkata,Bachelor's,4,2024-03-14,40000,4,4,No,No,vijay.iyer0082@company.com
+EMP0464,Vivaan Nair,44,Female,Operations,Logistics Coordinator,Kolkata,PhD,7,2019-04-12,30000,4,1,Yes,No,vivaan.nair0464@company.com
+EMP0687,Karthik Singh,31,Male,IT,Software Engineer,Chennai,PhD,4,2022-06-25,97500,1,4,No,No,karthik.singh0687@company.com
+EMP0735,Suresh Naidu,32,Male,HR,HR Manager,Hyderabad,PhD,1,2018-06-27,31500,1,3,No,Yes,suresh.naidu0735@company.com
+EMP0487,Pooja Verma,34,Male,Finance,Finance Manager,Hyderabad,PhD,12,2023-04-30,83500,1,2,No,No,pooja.verma0487@company.com
+EMP0677,Arjun Joshi,40,Male,Operations,Logistics Coordinator,Delhi,PhD,13,2017-11-28,86000,1,1,Yes,No,arjun.joshi0677@company.com
+EMP0980,Priya Patel,37,Male,HR,Recruiter,Bengaluru,Bachelor's,1,2019-11-21,66500,4,2,No,No,priya.patel0980@company.com
+EMP0806,Priya Sharma,30,Male,Sales,Sales Manager,Hyderabad,PhD,0,2016-05-25,42500,1,1,Yes,No,priya.sharma0806@company.com
+EMP0259,Aditya Patel,32,Male,Operations,Operations Executive,Chennai,PhD,4,2015-01-05,39500,1,1,No,Yes,aditya.patel0259@company.com
+EMP0934,Vivaan Rao,30,Male,Operations,Operations Manager,Mumbai,High School,6,2023-08-22,43000,5,1,Yes,No,vivaan.rao0934@company.com
+EMP0239,Priya Naidu,21,Male,Sales,Account Executive,Pune,Bachelor's,0,2016-04-16,26000,3,2,Yes,No,priya.naidu0239@company.com
+EMP0312,Kavya Nair,33,Female,Operations,Operations Executive,Unknown,PhD,0,2015-12-23,65000,1,4,Yes,No,kavya.nair0312@company.com
+EMP0051,Karthik Verma,24,Female,Operations,Operations Manager,Hyderabad,Master's,3,2016-07-09,85500,2,4,No,No,karthik.verma0051@company.com
+EMP0861,Rahul Patel,29,Female,Sales,Sales Executive,Delhi,Bachelor's,3,2019-07-02,27000,1,1,No,No,rahul.patel0861@company.com
+EMP0522,Harshitha Das,30,Male,Marketing,Marketing Executive,Bengaluru,Bachelor's,4,2021-02-22,41000,5,4,No,No,harshitha.das0522@company.com
+EMP0791,Rahul Kumar,36,Male,HR,HR Executive,Hyderabad,PhD,1,2016-12-12,61500,3,2,Yes,No,rahul.kumar0791@company.com
+EMP0341,Rahul Rao,38,Male,Sales,Sales Executive,Bengaluru,PhD,0,2020-07-31,37500,3,2,Yes,No,rahul.rao0341@company.com
+EMP0448,Harshitha Chowdary,23,Female,Operations,Operations Executive,Chennai,PhD,2,2017-10-23,87500,2,2,No,No,harshitha.chowdary0448@company.com
+EMP0881,Neha Chowdary,38,Male,Operations,Operations Executive,Bengaluru,Master's,0,2017-04-08,34500,4,2,Yes,No,neha.chowdary0881@company.com
+EMP0359,Vijay Patel,29,Male,Marketing,Marketing Executive,Hyderabad,Master's,2,2022-10-04,70000,5,4,No,No,vijay.patel0359@company.com
+EMP0773,Aditya Naidu,27,Female,Finance,Finance Manager,Hyderabad,PhD,6,2016-05-11,80250,2,3,Yes,No,aditya.naidu0773@company.com
+EMP0683,Vijay Yadav,27,Male,Finance,Financial Analyst,Pune,High School,6,2020-06-14,78500,5,1,No,No,vijay.yadav0683@company.com
+EMP0849,Sneha Patel,29,Female,Operations,Logistics Coordinator,Delhi,PhD,8,2017-07-10,37000,4,4,Yes,No,sneha.patel0849@company.com
+EMP0676,Isha Chowdary,21,Female,Operations,Operations Manager,Bengaluru,Bachelor's,0,2018-07-09,66000,2,2,Yes,Yes,isha.chowdary0676@company.com
+EMP0599,Pooja Yadav,37,Male,HR,HR Executive,Kolkata,Master's,3,2024-05-02,49500,5,3,No,No,pooja.yadav0599@company.com
+EMP0585,Suresh Sharma,41,Female,Finance,Accountant,Hyderabad,Bachelor's,1,2024-10-23,52000,4,3,No,No,suresh.sharma0585@company.com
+EMP0310,Lakshmi Patel,41,Male,Finance,Finance Manager,Kolkata,PhD,17,2015-05-23,77500,2,2,Yes,No,lakshmi.patel0310@company.com
+EMP0994,Karthik Patel,35,Female,Operations,Logistics Coordinator,Pune,Master's,7,2019-05-19,60500,4,2,No,No,karthik.patel0994@company.com
+EMP0206,Isha Mehta,39,Male,HR,HR Manager,Chennai,Bachelor's,15,2022-04-02,32500,1,3,No,No,isha.mehta0206@company.com
+EMP0505,Ramesh Yadav,33,Female,HR,HR Manager,Kolkata,High School,2,2024-05-08,47000,2,4,Yes,No,ramesh.yadav0505@company.com
+EMP0603,Rohan Mehta,25,Male,HR,HR Manager,Delhi,Master's,4,2020-03-03,78000,3,4,No,No,rohan.mehta0603@company.com
+EMP0579,Suresh Reddy,34,Female,IT,IT Manager,Pune,Master's,2,2022-11-23,116000,5,1,No,No,suresh.reddy0579@company.com
+EMP0591,Kavya Yadav,45,Male,Marketing,Content Strategist,Hyderabad,Master's,24,2016-05-12,94000,2,1,No,No,kavya.yadav0591@company.com
+EMP0782,Sneha Nair,26,Male,Finance,Accountant,Delhi,PhD,5,2017-08-09,53000,3,1,No,No,sneha.nair0782@company.com
+EMP0484,Anil Mehta,46,Male,HR,Recruiter,Kolkata,PhD,0,2024-06-27,62000,4,4,Yes,No,anil.mehta0484@company.com
+EMP0582,Harshitha Singh,43,Male,IT,Data Analyst,Bengaluru,Master's,5,2021-01-19,53500,3,4,No,No,harshitha.singh0582@company.com
+EMP0943,Vivaan Rao,41,Female,IT,Software Engineer,Bengaluru,Master's,1,2020-01-15,60000,4,1,Yes,No,vivaan.rao0943@company.com
+EMP0048,Isha Joshi,50,Male,Sales,Sales Manager,Mumbai,PhD,2,2019-07-28,46500,4,1,No,No,isha.joshi0048@company.com
+EMP0982,Anil Mehta,25,Female,Operations,Operations Manager,Bengaluru,PhD,1,2020-08-25,90000,4,4,No,Yes,anil.mehta0982@company.com
+EMP0974,Divya Naidu,37,Female,Sales,Account Executive,Kolkata,PhD,16,2020-10-31,70500,5,3,No,No,divya.naidu0974@company.com
+EMP0925,Arjun Yadav,25,Male,Operations,Operations Executive,Pune,PhD,3,2021-11-29,90000,5,1,No,No,arjun.yadav0925@company.com
+EMP0020,Isha Patel,29,Female,Sales,Sales Executive,Mumbai,Master's,8,2017-02-23,37000,4,2,Yes,No,isha.patel0020@company.com
+EMP0387,Neha Iyer,25,Male,Operations,Operations Executive,Hyderabad,High School,1,2019-02-07,52000,4,3,Yes,No,neha.iyer0387@company.com
+EMP0867,Pooja Nair,27,Female,Operations,Operations Manager,Pune,PhD,4,2016-02-09,30000,2,2,Yes,No,pooja.nair0867@company.com
+EMP0305,Vivaan Mehta,33,Male,Marketing,Marketing Manager,Hyderabad,High School,7,2024-06-02,64000,3,4,Yes,No,vivaan.mehta0305@company.com
+EMP0693,Karthik Reddy,21,Female,HR,HR Manager,Bengaluru,PhD,0,2018-10-30,44000,3,2,Yes,No,karthik.reddy0693@company.com
+EMP0321,Aditya Iyer,28,Male,HR,HR Manager,Hyderabad,High School,3,2023-05-26,75000,2,2,Yes,No,aditya.iyer0321@company.com
+EMP0530,Harshitha Joshi,34,Male,Operations,Operations Executive,Delhi,Bachelor's,13,2016-08-12,75000,4,4,No,No,harshitha.joshi0530@company.com
+EMP0454,Rahul Yadav,41,Male,Marketing,Marketing Manager,Hyderabad,High School,2,2015-10-18,30500,3,4,No,No,rahul.yadav0454@company.com
+EMP0843,Ramesh Patel,26,Male,Sales,Account Executive,Hyderabad,Master's,0,2020-10-04,71000,1,3,Yes,No,ramesh.patel0843@company.com
+EMP0639,Suresh Verma,49,Female,IT,System Administrator,Kolkata,High School,0,2022-05-21,106000,1,1,No,No,suresh.verma0639@company.com
+EMP0161,Arjun Patel,24,Female,Finance,Finance Manager,Mumbai,Bachelor's,3,2024-09-26,39500,3,2,No,No,arjun.patel0161@company.com
+EMP0375,Aditya Verma,33,Male,Finance,Finance Manager,Kolkata,Master's,1,2018-09-20,38000,5,1,Yes,No,aditya.verma0375@company.com
+EMP0178,Karthik Chowdary,25,Female,Operations,Operations Manager,Chennai,Master's,4,2020-11-22,51000,3,4,Yes,No,karthik.chowdary0178@company.com
+EMP0650,Arjun Gupta,28,Male,Operations,Operations Manager,Chennai,Bachelor's,2,2018-07-09,65000,5,4,No,No,arjun.gupta0650@company.com
+EMP0061,Harshitha Yadav,35,Female,Finance,Finance Manager,Unknown,High School,0,2023-07-03,55000,1,3,Yes,No,harshitha.yadav0061@company.com
+EMP0437,Lakshmi Rao,28,Female,IT,Software Engineer,Pune,Master's,7,2019-09-26,115000,3,2,Yes,No,lakshmi.rao0437@company.com
+EMP0946,Pooja Rao,31,Male,IT,Data Analyst,Chennai,PhD,10,2020-11-29,66000,4,3,No,No,pooja.rao0946@company.com
+EMP0315,Anil Kumar,31,Male,Sales,Sales Manager,Pune,PhD,4,2024-12-22,82000,3,3,Yes,No,anil.kumar0315@company.com
+EMP0967,Meera Nair,29,Male,Finance,Accountant,Mumbai,Master's,6,2015-02-22,91500,1,2,Yes,No,meera.nair0967@company.com
+EMP0249,Meera Naidu,24,Male,Operations,Operations Manager,Bengaluru,High School,3,2021-02-15,40000,4,3,No,No,meera.naidu0249@company.com
+EMP0783,Ananya Mehta,39,Male,HR,HR Manager,Delhi,Bachelor's,2,2017-06-20,31500,4,3,No,No,ananya.mehta0783@company.com
+EMP0108,Priya Das,28,Female,Marketing,Marketing Manager,Hyderabad,PhD,7,2021-07-25,68000,1,1,Yes,No,priya.das0108@company.com
+EMP0769,Isha Rao,27,Male,Marketing,Marketing Executive,Delhi,Bachelor's,1,2020-08-20,64750,4,1,No,No,isha.rao0769@company.com
+EMP0237,Meera Reddy,39,Male,IT,Software Engineer,Kolkata,Bachelor's,7,2020-05-31,52500,3,3,No,No,meera.reddy0237@company.com
+EMP0040,Karthik Iyer,36,Female,Finance,Finance Manager,Chennai,High School,2,2019-04-02,92500,3,3,Yes,No,karthik.iyer0040@company.com
+EMP0430,Harshitha Verma,31,Male,Sales,Sales Executive,Kolkata,PhD,4,2015-09-19,85500,5,1,Yes,No,harshitha.verma0430@company.com
+EMP0829,Arjun Yadav,34,Male,IT,Software Engineer,Delhi,PhD,11,2016-05-06,53500,3,1,Yes,Yes,arjun.yadav0829@company.com
+EMP0100,Divya Joshi,41,Female,Finance,Finance Manager,Delhi,Master's,2,2016-02-10,105500,2,4,No,No,divya.joshi0100@company.com
+EMP0234,Isha Yadav,35,Female,Operations,Operations Manager,Chennai,PhD,0,2023-11-07,51000,5,1,No,No,isha.yadav0234@company.com
+EMP0013,Lakshmi Sharma,39,Female,IT,Data Analyst,Bengaluru,High School,2,2021-01-18,154000,1,3,No,No,lakshmi.sharma0013@company.com
+EMP0251,Ananya Gupta,30,Female,HR,HR Executive,Pune,Master's,1,2021-05-24,47500,3,3,Yes,No,ananya.gupta0251@company.com
+EMP0825,Diya Patel,38,Male,Marketing,Marketing Executive,Mumbai,Bachelor's,0,2019-12-15,78500,1,3,Yes,No,diya.patel0825@company.com
+EMP0311,Ramesh Joshi,33,Male,HR,HR Executive,Kolkata,Bachelor's,2,2015-06-24,52000,5,3,No,No,ramesh.joshi0311@company.com
+EMP0590,Pooja Verma,31,Female,Finance,Financial Analyst,Bengaluru,Bachelor's,0,2019-02-23,50500,3,4,Yes,No,pooja.verma0590@company.com
+EMP0788,Isha Nair,33,Male,HR,Recruiter,Bengaluru,Master's,0,2021-09-15,84000,1,4,No,No,isha.nair0788@company.com
+EMP0642,Siddharth Joshi,36,Male,IT,IT Manager,Mumbai,High School,6,2024-01-14,129500,2,2,No,No,siddharth.joshi0642@company.com
+EMP0917,Diya Gupta,21,Male,Sales,Sales Manager,Bengaluru,PhD,0,2018-11-01,87500,4,4,Yes,No,diya.gupta0917@company.com
+EMP0906,Aarav Patel,29,Female,Marketing,Marketing Manager,Chennai,High School,2,2020-07-30,36500,4,1,No,Yes,aarav.patel0906@company.com
+EMP0932,Neha Patel,33,Male,Sales,Sales Executive,Chennai,High School,0,2019-11-27,25500,5,4,Yes,No,neha.patel0932@company.com
+EMP0517,Karthik Chowdary,25,Female,Finance,Accountant,Bengaluru,Master's,4,2015-12-19,71000,2,1,No,No,karthik.chowdary0517@company.com
+EMP0919,Vijay Nair,27,Male,Operations,Logistics Coordinator,Mumbai,PhD,0,2023-05-01,82500,2,4,No,No,vijay.nair0919@company.com
+EMP0580,Pooja Singh,40,Male,Finance,Financial Analyst,Chennai,Master's,7,2022-10-30,115000,3,3,Yes,Yes,pooja.singh0580@company.com
+EMP0122,Sneha Reddy,33,Female,Marketing,Content Strategist,Kolkata,Unknown,2,2024-04-30,78000,2,4,No,Yes,sneha.reddy0122@company.com
+EMP0883,Siddharth Sharma,28,Male,Marketing,Content Strategist,Hyderabad,PhD,0,2016-08-03,30000,2,3,No,No,siddharth.sharma0883@company.com
+EMP0188,Lakshmi Nair,43,Male,Marketing,Marketing Manager,Hyderabad,High School,0,2019-07-19,87500,2,2,No,No,lakshmi.nair0188@company.com
+EMP0017,Aditya Verma,21,Female,Sales,Account Executive,Delhi,Bachelor's,0,2022-01-28,28500,3,4,Yes,No,aditya.verma0017@company.com
+EMP0859,Meera Kumar,22,Male,Finance,Financial Analyst,Pune,Bachelor's,1,2018-03-01,76000,2,3,Yes,No,meera.kumar0859@company.com
+EMP0560,Divya Kumar,30,Male,Sales,Sales Executive,Kolkata,Bachelor's,2,2020-07-29,63500,4,3,No,No,divya.kumar0560@company.com
+EMP0681,Harshitha Sharma,40,Female,Operations,Logistics Coordinator,Chennai,Bachelor's,12,2019-12-29,92000,2,3,No,No,harshitha.sharma0681@company.com
+EMP0409,Kavya Singh,23,Male,IT,IT Manager,Pune,High School,2,2018-12-17,120000,1,3,No,Yes,kavya.singh0409@company.com
+EMP0330,Suresh Reddy,31,Female,Finance,Accountant,Mumbai,High School,5,2020-04-11,39500,4,3,No,No,suresh.reddy0330@company.com
+EMP0862,Siddharth Kumar,32,Female,Finance,Finance Manager,Hyderabad,PhD,0,2018-06-09,94500,1,4,Yes,No,siddharth.kumar0862@company.com
+EMP0107,Isha Reddy,34,Male,Finance,Finance Manager,Bengaluru,Bachelor's,0,2016-03-18,76500,1,2,No,No,isha.reddy0107@company.com
+EMP0922,Diya Naidu,42,Female,IT,System Administrator,Unknown,PhD,17,2015-03-08,76000,4,4,No,No,diya.naidu0922@company.com
+EMP0024,Harshitha Gupta,40,Male,Operations,Operations Manager,Chennai,High School,2,2015-08-23,28500,2,1,Yes,No,harshitha.gupta0024@company.com
+EMP0854,Sneha Joshi,33,Male,HR,HR Manager,Chennai,Unknown,3,2019-06-08,49000,1,4,No,No,sneha.joshi0854@company.com
+EMP0070,Aarav Joshi,44,Female,HR,HR Executive,Pune,PhD,1,2021-03-10,56000,3,1,Yes,No,aarav.joshi0070@company.com
+EMP0633,Meera Singh,40,Female,Sales,Account Executive,Kolkata,High School,5,2023-12-26,59500,3,3,No,No,meera.singh0633@company.com
+EMP0465,Aarav Das,25,Male,Operations,Logistics Coordinator,Bengaluru,High School,1,2024-07-11,67000,3,2,No,No,aarav.das0465@company.com
+EMP0798,Vijay Mehta,30,Female,Finance,Financial Analyst,Pune,Master's,9,2023-08-26,112500,1,4,No,No,vijay.mehta0798@company.com
+EMP0495,Ramesh Yadav,41,Female,Marketing,Content Strategist,Hyderabad,PhD,15,2017-09-01,64750,1,1,Yes,No,ramesh.yadav0495@company.com
+EMP0887,Rohan Patel,38,Female,IT,Software Engineer,Mumbai,PhD,8,2023-11-06,40000,4,4,Yes,No,rohan.patel0887@company.com
+EMP0601,Aarav Naidu,32,Female,HR,HR Manager,Hyderabad,High School,3,2022-09-18,64500,5,3,No,No,aarav.naidu0601@company.com
+EMP0383,Isha Nair,39,Female,Marketing,Marketing Executive,Pune,Bachelor's,2,2017-03-03,52000,5,3,No,No,isha.nair0383@company.com
+EMP0898,Vijay Reddy,57,Female,Marketing,Marketing Executive,Hyderabad,Master's,10,2017-06-15,57000,4,4,Yes,No,vijay.reddy0898@company.com
+EMP0075,Ananya Gupta,29,Female,Finance,Finance Manager,Pune,PhD,1,2022-04-22,80250,1,4,No,No,ananya.gupta0075@company.com
+EMP0219,Ananya Verma,42,Male,HR,Recruiter,Pune,Master's,0,2024-12-14,56000,5,1,Yes,No,ananya.verma0219@company.com
+EMP0539,Siddharth Yadav,50,Male,IT,Data Analyst,Kolkata,High School,6,2017-12-06,106500,3,1,Yes,No,siddharth.yadav0539@company.com
+EMP0266,Aditya Sharma,43,Male,Marketing,Marketing Manager,Delhi,Master's,1,2016-12-08,83000,2,1,Yes,No,aditya.sharma0266@company.com
+EMP0990,Rohan Kumar,21,Male,Finance,Accountant,Chennai,Bachelor's,0,2022-02-18,36500,4,4,No,No,rohan.kumar0990@company.com
+EMP0111,Pooja Verma,35,Female,Operations,Logistics Coordinator,Pune,High School,0,2019-03-07,81500,4,3,No,No,pooja.verma0111@company.com
+EMP0405,Priya Verma,33,Male,Sales,Sales Executive,Hyderabad,High School,1,2020-09-13,51000,1,2,No,No,priya.verma0405@company.com
+EMP0362,Anil Naidu,21,Female,Marketing,Marketing Manager,Chennai,PhD,0,2022-10-14,74500,5,4,No,No,anil.naidu0362@company.com
+EMP0955,Vijay Yadav,36,Male,Operations,Operations Manager,Delhi,Master's,15,2018-02-23,47500,3,1,No,No,vijay.yadav0955@company.com
+EMP0802,Rohan Rao,28,Male,Operations,Logistics Coordinator,Pune,PhD,6,2023-09-17,80500,3,1,Yes,No,rohan.rao0802@company.com
+EMP0664,Karthik Rao,31,Male,Sales,Sales Executive,Chennai,High School,0,2024-09-26,43000,5,2,No,No,karthik.rao0664@company.com
+EMP0186,Priya Iyer,39,Female,Marketing,Marketing Manager,Pune,PhD,2,2016-03-15,94500,2,4,No,No,priya.iyer0186@company.com
+EMP0287,Karthik Mehta,35,Male,Finance,Accountant,Mumbai,Master's,5,2019-04-17,80250,3,4,Yes,No,karthik.mehta0287@company.com
+EMP0236,Ananya Kumar,25,Male,IT,IT Manager,Hyderabad,Master's,1,2016-03-09,41000,4,4,Yes,No,ananya.kumar0236@company.com
+EMP0809,Arjun Sharma,28,Female,Marketing,Marketing Executive,Kolkata,PhD,7,2018-12-29,91000,2,1,Yes,No,arjun.sharma0809@company.com
+EMP0789,Priya Kumar,39,Male,Sales,Sales Executive,Chennai,High School,10,2024-07-01,72500,2,2,No,No,priya.kumar0789@company.com
+EMP0680,Isha Patel,42,Female,Operations,Logistics Coordinator,Hyderabad,High School,5,2017-02-20,31000,1,2,Yes,Yes,isha.patel0680@company.com
+EMP0062,Neha Mehta,27,Female,Finance,Finance Manager,Chennai,Master's,4,2017-09-23,61000,4,3,No,No,neha.mehta0062@company.com
+EMP0367,Ramesh Reddy,21,Male,Operations,Operations Executive,Mumbai,High School,0,2018-04-19,56000,3,1,No,No,ramesh.reddy0367@company.com
+EMP0346,Kavya Chowdary,42,Female,IT,System Administrator,Kolkata,PhD,10,2017-01-19,53500,4,4,Yes,No,kavya.chowdary0346@company.com
+EMP0456,Rahul Singh,51,Male,Sales,Account Executive,Chennai,Bachelor's,2,2017-08-04,59500,5,4,Yes,No,rahul.singh0456@company.com
+EMP0742,Meera Mehta,23,Female,Sales,Sales Executive,Chennai,Bachelor's,2,2016-06-06,54000,2,4,No,No,meera.mehta0742@company.com
+EMP0732,Vivaan Nair,28,Female,Finance,Finance Manager,Kolkata,PhD,6,2022-07-20,115000,3,1,No,Yes,vivaan.nair0732@company.com
+EMP0827,Meera Patel,33,Female,Sales,Account Executive,Mumbai,High School,2,2022-04-16,47000,1,2,No,No,meera.patel0827@company.com
+EMP0759,Ramesh Nair,28,Female,Sales,Account Executive,Bengaluru,Master's,4,2017-03-31,46500,2,2,No,No,ramesh.nair0759@company.com
+EMP0348,Aarav Patel,47,Female,Marketing,Content Strategist,Hyderabad,High School,9,2023-09-27,55000,4,4,Yes,No,aarav.patel0348@company.com
+EMP0308,Siddharth Rao,34,Male,Sales,Sales Manager,Mumbai,High School,13,2019-12-07,55000,1,3,No,Yes,siddharth.rao0308@company.com
+EMP0869,Karthik Rao,33,Male,Finance,Finance Manager,Bengaluru,High School,1,2020-08-25,102000,5,1,Yes,Yes,karthik.rao0869@company.com
+EMP0135,Divya Gupta,27,Female,HR,HR Executive,Delhi,PhD,6,2024-04-28,67000,3,2,No,No,divya.gupta0135@company.com
+EMP0034,Karthik Naidu,35,Female,Operations,Logistics Coordinator,Kolkata,High School,13,2024-02-03,42000,4,2,Yes,No,karthik.naidu0034@company.com
+EMP0786,Neha Sharma,35,Male,Marketing,Marketing Manager,Delhi,High School,0,2023-04-27,46000,3,2,No,No,neha.sharma0786@company.com
+EMP0460,Diya Sharma,35,Male,Finance,Accountant,Bengaluru,High School,0,2023-02-22,37500,3,2,Yes,No,diya.sharma0460@company.com
+EMP0058,Meera Rao,39,Female,Marketing,Marketing Manager,Kolkata,Bachelor's,7,2023-09-08,64750,1,3,No,No,meera.rao0058@company.com
+EMP0805,Ananya Joshi,28,Female,Operations,Operations Executive,Pune,High School,7,2024-01-28,78000,2,1,No,No,ananya.joshi0805@company.com
+EMP0637,Ramesh Kumar,30,Female,IT,System Administrator,Mumbai,High School,1,2022-03-31,59000,2,2,Yes,No,ramesh.kumar0637@company.com
+EMP0774,Suresh Chowdary,36,Female,Marketing,Marketing Executive,Bengaluru,PhD,6,2020-03-08,31500,2,4,Yes,No,suresh.chowdary0774@company.com
+EMP0332,Aarav Chowdary,36,Female,IT,Data Analyst,Mumbai,Bachelor's,1,2018-07-07,116000,5,2,No,No,aarav.chowdary0332@company.com
+EMP0390,Vivaan Nair,40,Male,Finance,Financial Analyst,Pune,Master's,2,2020-02-06,109500,3,2,No,No,vivaan.nair0390@company.com
+EMP0319,Sneha Singh,33,Female,Sales,Sales Executive,Bengaluru,PhD,12,2015-05-16,54500,5,4,Yes,No,sneha.singh0319@company.com
+EMP0292,Karthik Gupta,26,Male,Marketing,Content Strategist,Chennai,Master's,2,2018-12-24,95000,3,1,No,No,karthik.gupta0292@company.com
+EMP0047,Priya Reddy,37,Male,Operations,Operations Manager,Mumbai,Bachelor's,0,2017-08-18,44000,4,2,Yes,No,priya.reddy0047@company.com
+EMP0278,Vivaan Patel,46,Female,Marketing,Marketing Executive,Delhi,High School,8,2019-09-16,64000,2,4,No,Yes,vivaan.patel0278@company.com
+EMP0989,Harshitha Gupta,21,Male,Finance,Accountant,Kolkata,Master's,0,2016-05-13,60000,5,4,Yes,No,harshitha.gupta0989@company.com
+EMP0952,Rahul Mehta,27,Male,IT,IT Manager,Pune,High School,0,2017-07-16,60000,3,1,Yes,No,rahul.mehta0952@company.com
+EMP0225,Arjun Patel,33,Male,IT,IT Manager,Mumbai,PhD,1,2019-01-14,106500,4,4,Yes,No,arjun.patel0225@company.com
+EMP0894,Rohan Reddy,37,Male,Marketing,Marketing Executive,Delhi,High School,16,2015-05-04,40000,5,4,Yes,Yes,rohan.reddy0894@company.com
+EMP0281,Karthik Chowdary,35,Female,HR,Recruiter,Bengaluru,PhD,6,2016-03-22,36500,1,3,Yes,No,karthik.chowdary0281@company.com
+EMP0860,Rahul Yadav,37,Male,IT,Data Analyst,Pune,Unknown,7,2022-06-22,138000,2,2,Yes,Yes,rahul.yadav0860@company.com
+EMP0001,Siddharth Kumar,36,Male,Operations,Operations Executive,Pune,High School,7,2015-04-13,76500,5,1,No,No,siddharth.kumar0001@company.com
+EMP0746,Vijay Nair,29,Female,Finance,Finance Manager,Mumbai,PhD,4,2017-05-23,55000,2,1,No,No,vijay.nair0746@company.com
+EMP0938,Karthik Rao,35,Male,Finance,Finance Manager,Mumbai,High School,1,2021-09-23,81000,5,1,Yes,No,karthik.rao0938@company.com
+EMP0324,Divya Das,44,Male,Finance,Financial Analyst,Delhi,Master's,1,2022-08-05,79000,5,3,No,Yes,divya.das0324@company.com
+EMP0067,Ramesh Verma,25,Male,Finance,Financial Analyst,Mumbai,Master's,4,2015-10-31,84000,1,2,Yes,No,ramesh.verma0067@company.com
+EMP0427,Rohan Gupta,30,Female,Marketing,Content Strategist,Hyderabad,PhD,9,2020-03-14,74000,1,1,Yes,No,rohan.gupta0427@company.com
+EMP0747,Arjun Patel,24,Female,Sales,Sales Executive,Hyderabad,Bachelor's,3,2019-01-05,26500,5,3,Yes,No,arjun.patel0747@company.com
+EMP0675,Isha Gupta,39,Male,Marketing,Marketing Executive,Kolkata,PhD,2,2016-04-11,81500,1,1,No,No,isha.gupta0675@company.com
+EMP0665,Arjun Nair,41,Male,Sales,Sales Executive,Unknown,High School,4,2023-08-13,57000,4,3,Yes,No,arjun.nair0665@company.com
+EMP0964,Siddharth Das,26,Female,HR,HR Executive,Hyderabad,High School,5,2020-12-19,33500,2,3,No,No,siddharth.das0964@company.com
+EMP0295,Anil Patel,26,Male,IT,Software Engineer,Kolkata,Master's,0,2015-03-31,57500,1,3,No,No,anil.patel0295@company.com
+EMP0371,Divya Yadav,38,Male,IT,System Administrator,Delhi,Master's,3,2018-04-17,66000,4,2,Yes,No,divya.yadav0371@company.com
+EMP0765,Isha Iyer,37,Male,Finance,Accountant,Mumbai,High School,5,2018-09-08,83000,5,2,Yes,No,isha.iyer0765@company.com
+EMP0246,Aarav Yadav,28,Male,Finance,Finance Manager,Mumbai,PhD,3,2015-08-08,108500,5,4,No,Yes,aarav.yadav0246@company.com
+EMP0258,Karthik Verma,32,Female,Sales,Sales Manager,Pune,Master's,1,2022-06-14,83500,2,4,Yes,No,karthik.verma0258@company.com
+EMP0162,Rahul Rao,33,Male,Marketing,Content Strategist,Pune,Master's,1,2024-06-26,35500,5,1,Yes,No,rahul.rao0162@company.com
+EMP0743,Aarav Patel,38,Male,Marketing,Content Strategist,Mumbai,High School,3,2018-04-07,55500,4,3,Yes,No,aarav.patel0743@company.com
+EMP0620,Isha Naidu,30,Male,Finance,Finance Manager,Bengaluru,PhD,3,2018-02-16,47500,4,2,Yes,No,isha.naidu0620@company.com
+EMP0615,Lakshmi Patel,33,Female,Sales,Sales Manager,Kolkata,Unknown,0,2016-05-21,55000,3,1,Yes,Yes,lakshmi.patel0615@company.com
+EMP0672,Anil Patel,41,Female,Finance,Finance Manager,Chennai,High School,12,2017-07-07,90000,3,4,No,Yes,anil.patel0672@company.com
+EMP0879,Rohan Sharma,21,Male,Operations,Operations Manager,Hyderabad,PhD,0,2016-02-15,75500,1,1,Yes,No,rohan.sharma0879@company.com
+EMP0660,Arjun Nair,22,Male,Operations,Logistics Coordinator,Mumbai,PhD,1,2019-11-09,34500,3,3,No,No,arjun.nair0660@company.com
+EMP0689,Arjun Kumar,33,Female,IT,IT Manager,Bengaluru,Master's,6,2016-04-11,114000,3,1,No,Yes,arjun.kumar0689@company.com
+EMP0248,Isha Yadav,41,Male,IT,Data Analyst,Bengaluru,High School,0,2021-01-11,74500,3,3,Yes,No,isha.yadav0248@company.com
+EMP0556,Siddharth Yadav,41,Female,HR,HR Executive,Delhi,Master's,15,2023-01-27,84500,4,4,Yes,No,siddharth.yadav0556@company.com
+EMP0240,Kavya Gupta,44,Male,IT,IT Manager,Pune,PhD,0,2020-03-07,67500,4,1,Yes,No,kavya.gupta0240@company.com
+EMP0221,Vijay Patel,36,Male,Operations,Logistics Coordinator,Chennai,Master's,6,2018-09-20,51500,1,1,No,No,vijay.patel0221@company.com
+EMP0852,Arjun Sharma,33,Female,Marketing,Content Strategist,Pune,Bachelor's,0,2018-09-07,50500,4,3,Yes,No,arjun.sharma0852@company.com
+EMP0093,Suresh Singh,21,Female,HR,Recruiter,Pune,Bachelor's,0,2023-12-29,48000,1,1,No,No,suresh.singh0093@company.com
+EMP0115,Aditya Singh,39,Female,HR,Recruiter,Hyderabad,PhD,1,2022-02-06,83000,3,2,No,No,aditya.singh0115@company.com
+EMP0551,Ananya Chowdary,43,Male,Sales,Sales Executive,Hyderabad,Bachelor's,6,2015-10-16,54000,1,1,No,No,ananya.chowdary0551@company.com
+EMP0718,Ananya Verma,33,Female,Marketing,Marketing Manager,Hyderabad,PhD,2,2019-04-27,96000,1,4,Yes,No,ananya.verma0718@company.com
+EMP0077,Arjun Das,25,Male,Finance,Accountant,Pune,PhD,4,2018-07-12,56000,4,1,Yes,No,arjun.das0077@company.com
+EMP0372,Arjun Das,32,Female,Sales,Account Executive,Chennai,Master's,3,2024-12-06,45500,1,3,No,No,arjun.das0372@company.com
+EMP0488,Suresh Verma,21,Male,Operations,Operations Executive,Bengaluru,PhD,0,2021-04-03,52000,4,3,No,No,suresh.verma0488@company.com
+EMP0483,Neha Kumar,33,Male,Sales,Account Executive,Mumbai,High School,1,2021-12-02,42000,3,1,No,Yes,neha.kumar0483@company.com
+EMP0133,Harshitha Singh,21,Male,HR,HR Executive,Mumbai,Bachelor's,0,2018-10-31,82000,1,3,Yes,No,harshitha.singh0133@company.com
+EMP0536,Neha Rao,21,Male,Operations,Logistics Coordinator,Pune,PhD,0,2023-05-28,46000,5,2,Yes,No,neha.rao0536@company.com
+EMP0384,Siddharth Joshi,27,Female,Finance,Accountant,Kolkata,Master's,0,2015-01-20,61500,2,3,No,Yes,siddharth.joshi0384@company.com
+EMP0059,Kavya Nair,35,Male,HR,HR Manager,Hyderabad,Master's,6,2021-05-23,62500,2,4,Yes,Yes,kavya.nair0059@company.com
+EMP0290,Karthik Sharma,22,Female,Marketing,Marketing Manager,Chennai,Bachelor's,1,2018-08-10,57000,1,3,Yes,No,karthik.sharma0290@company.com
+EMP0247,Isha Yadav,33,Male,Operations,Operations Manager,Delhi,High School,5,2019-08-30,74500,2,3,Yes,No,isha.yadav0247@company.com
+EMP0440,Meera Iyer,35,Female,HR,HR Executive,Bengaluru,PhD,12,2020-07-14,40000,1,3,Yes,No,meera.iyer0440@company.com
+EMP0896,Vivaan Gupta,21,Male,Sales,Sales Executive,Delhi,PhD,0,2015-09-03,82000,4,4,No,Yes,vivaan.gupta0896@company.com
+EMP0041,Isha Chowdary,21,Female,Finance,Finance Manager,Pune,Unknown,0,2021-10-20,90500,5,4,Yes,Yes,isha.chowdary0041@company.com
+EMP0090,Isha Iyer,24,Male,Finance,Financial Analyst,Delhi,PhD,3,2022-06-24,35500,3,3,No,Yes,isha.iyer0090@company.com
+EMP0193,Pooja Singh,27,Male,Sales,Account Executive,Mumbai,Master's,0,2016-04-04,29000,5,4,Yes,No,pooja.singh0193@company.com
+EMP0447,Suresh Mehta,42,Female,Finance,Accountant,Pune,Bachelor's,9,2018-07-21,118000,1,4,No,No,suresh.mehta0447@company.com
+EMP0069,Vijay Naidu,33,Male,Marketing,Marketing Manager,Pune,Bachelor's,5,2015-09-04,72500,3,1,Yes,No,vijay.naidu0069@company.com
+EMP0679,Aarav Singh,33,Male,HR,HR Executive,Mumbai,PhD,0,2015-02-26,38500,2,2,No,No,aarav.singh0679@company.com
+EMP0531,Pooja Chowdary,32,Female,Marketing,Marketing Executive,Bengaluru,Bachelor's,0,2020-02-05,65500,2,4,Yes,No,pooja.chowdary0531@company.com
+EMP0986,Lakshmi Verma,22,Male,Sales,Sales Executive,Chennai,Bachelor's,1,2023-04-21,63000,5,4,Yes,No,lakshmi.verma0986@company.com
+EMP0140,Aarav Nair,26,Male,HR,HR Manager,Kolkata,Master's,5,2015-12-01,49000,2,2,Yes,No,aarav.nair0140@company.com
+EMP0923,Priya Naidu,41,Male,IT,IT Manager,Hyderabad,PhD,1,2020-11-12,156500,3,2,Yes,No,priya.naidu0923@company.com
+EMP0496,Rahul Verma,37,Male,Marketing,Content Strategist,Mumbai,High School,3,2021-12-13,74000,3,1,Yes,Yes,rahul.verma0496@company.com
+EMP0119,Ananya Iyer,31,Female,HR,HR Manager,Delhi,High School,8,2017-05-15,71500,4,4,Yes,No,ananya.iyer0119@company.com
+EMP0840,Ananya Sharma,42,Male,IT,Data Analyst,Hyderabad,Bachelor's,1,2024-09-28,135500,4,1,Yes,No,ananya.sharma0840@company.com
+EMP0948,Neha Sharma,21,Female,Marketing,Content Strategist,Delhi,High School,0,2021-08-18,56500,4,3,Yes,No,neha.sharma0948@company.com
+EMP0813,Neha Verma,21,Male,Operations,Operations Executive,Hyderabad,High School,0,2024-10-02,61000,3,4,Yes,No,neha.verma0813@company.com
+EMP0351,Siddharth Nair,31,Female,HR,HR Executive,Delhi,Bachelor's,2,2023-06-05,56000,5,4,No,No,siddharth.nair0351@company.com
+EMP0720,Rohan Mehta,36,Male,Sales,Account Executive,Kolkata,Bachelor's,6,2020-08-11,38000,5,4,No,No,rohan.mehta0720@company.com
+EMP0433,Isha Joshi,40,Female,Operations,Logistics Coordinator,Bengaluru,PhD,3,2016-12-26,66000,5,2,Yes,No,isha.joshi0433@company.com
+EMP0386,Aarav Sharma,21,Female,IT,Software Engineer,Kolkata,Bachelor's,0,2023-02-27,49000,1,3,No,No,aarav.sharma0386@company.com
+EMP0957,Priya Singh,39,Female,Finance,Financial Analyst,Kolkata,Master's,4,2017-02-08,76000,4,2,Yes,Yes,priya.singh0957@company.com
+EMP0711,Siddharth Das,24,Female,Marketing,Marketing Manager,Chennai,High School,3,2021-12-29,58500,4,3,Yes,Yes,siddharth.das0711@company.com
+EMP0376,Kavya Joshi,44,Female,IT,IT Manager,Delhi,PhD,20,2019-05-09,94000,1,1,Yes,No,kavya.joshi0376@company.com
+EMP0083,Rahul Kumar,37,Female,IT,IT Manager,Mumbai,PhD,7,2020-02-09,151500,1,3,No,No,rahul.kumar0083@company.com
+EMP0600,Aarav Patel,28,Female,Marketing,Marketing Manager,Bengaluru,PhD,0,2020-03-13,45500,1,3,No,Yes,aarav.patel0600@company.com
+EMP0736,Priya Verma,30,Female,HR,HR Executive,Chennai,Bachelor's,8,2020-04-23,41500,1,4,Yes,No,priya.verma0736@company.com
+EMP0796,Vijay Mehta,34,Female,Sales,Sales Executive,Hyderabad,PhD,1,2024-08-30,57500,4,3,No,No,vijay.mehta0796@company.com
+EMP0529,Sneha Joshi,21,Male,Finance,Accountant,Bengaluru,Unknown,0,2017-02-09,82000,2,1,Yes,No,sneha.joshi0529@company.com
+EMP0089,Kavya Kumar,33,Female,HR,HR Executive,Chennai,Bachelor's,8,2015-11-20,62500,2,4,No,No,kavya.kumar0089@company.com
+EMP0364,Anil Iyer,36,Male,IT,System Administrator,Kolkata,High School,0,2016-08-22,140500,3,4,Yes,No,anil.iyer0364@company.com
+EMP0274,Aditya Mehta,22,Male,Finance,Finance Manager,Unknown,High School,1,2018-08-03,58000,2,2,Yes,No,aditya.mehta0274@company.com
+EMP0595,Vivaan Mehta,48,Female,Finance,Financial Analyst,Mumbai,PhD,1,2021-10-06,86000,3,4,No,No,vivaan.mehta0595@company.com
+EMP0173,Harshitha Chowdary,21,Male,Sales,Sales Executive,Chennai,Bachelor's,0,2023-01-01,46500,3,3,Yes,No,harshitha.chowdary0173@company.com
+EMP0835,Siddharth Verma,33,Male,Operations,Operations Executive,Mumbai,Master's,12,2022-06-07,82000,2,2,Yes,Yes,siddharth.verma0835@company.com
+EMP0104,Ramesh Sharma,23,Male,Marketing,Content Strategist,Delhi,Master's,2,2023-12-15,42000,2,3,Yes,Yes,ramesh.sharma0104@company.com
+EMP0886,Ramesh Iyer,33,Female,Marketing,Marketing Executive,Bengaluru,High School,2,2022-08-14,59500,3,4,No,No,ramesh.iyer0886@company.com
+EMP0951,Divya Naidu,26,Male,Finance,Finance Manager,Mumbai,High School,1,2016-05-12,106500,1,2,Yes,No,divya.naidu0951@company.com
+EMP0046,Siddharth Rao,39,Female,Operations,Operations Manager,Pune,Bachelor's,2,2020-01-18,43000,3,4,Yes,No,siddharth.rao0046@company.com
+EMP0444,Siddharth Joshi,26,Female,Sales,Account Executive,Delhi,Bachelor's,5,2017-06-11,88000,3,1,No,No,siddharth.joshi0444@company.com
+EMP0575,Aarav Joshi,26,Male,Marketing,Content Strategist,Mumbai,Master's,5,2024-05-21,62000,4,2,Yes,No,aarav.joshi0575@company.com
+EMP0598,Aarav Joshi,21,Female,Sales,Account Executive,Hyderabad,Bachelor's,0,2023-06-25,49000,5,4,Yes,No,aarav.joshi0598@company.com
+EMP0624,Karthik Iyer,27,Male,Finance,Financial Analyst,Hyderabad,PhD,0,2020-02-26,38000,2,3,No,No,karthik.iyer0624@company.com
+EMP0745,Arjun Chowdary,31,Male,Marketing,Content Strategist,Hyderabad,Bachelor's,1,2019-09-11,53000,1,2,Yes,No,arjun.chowdary0745@company.com
+EMP0012,Vijay Rao,30,Male,Finance,Accountant,Chennai,High School,0,2020-02-02,35000,3,2,Yes,No,vijay.rao0012@company.com
+EMP0215,Diya Sharma,21,Female,Sales,Account Executive,Bengaluru,Bachelor's,0,2023-02-06,42500,1,1,Yes,No,diya.sharma0215@company.com
+EMP0345,Suresh Gupta,32,Female,Sales,Sales Executive,Bengaluru,PhD,3,2024-07-21,33500,5,3,Yes,No,suresh.gupta0345@company.com
+EMP0719,Aarav Rao,40,Male,Finance,Finance Manager,Mumbai,Unknown,7,2017-08-15,112500,3,4,No,No,aarav.rao0719@company.com
+EMP0992,Neha Das,33,Male,HR,HR Executive,Chennai,Master's,4,2018-03-06,54000,1,4,Yes,Yes,neha.das0992@company.com
+EMP0148,Rahul Verma,26,Female,Sales,Sales Manager,Bengaluru,PhD,3,2017-04-05,27500,5,4,No,No,rahul.verma0148@company.com
+EMP0300,Aarav Verma,47,Female,IT,System Administrator,Hyderabad,PhD,1,2023-10-29,52500,2,4,No,No,aarav.verma0300@company.com
+EMP0284,Siddharth Naidu,35,Female,Finance,Financial Analyst,Delhi,Bachelor's,0,2021-03-27,80250,1,1,Yes,No,siddharth.naidu0284@company.com
+EMP0767,Karthik Nair,41,Female,Finance,Accountant,Hyderabad,Bachelor's,7,2019-02-18,79000,1,2,No,Yes,karthik.nair0767@company.com
+EMP0413,Siddharth Kumar,38,Female,Sales,Sales Manager,Hyderabad,Master's,14,2022-02-08,76000,5,1,No,No,siddharth.kumar0413@company.com
+EMP0817,Arjun Reddy,28,Female,HR,HR Manager,Pune,Bachelor's,0,2016-04-18,44500,3,3,Yes,No,arjun.reddy0817@company.com
+EMP0763,Meera Das,31,Female,Operations,Operations Manager,Bengaluru,High School,10,2018-10-23,40500,5,1,Yes,No,meera.das0763@company.com
+EMP0937,Diya Sharma,41,Male,IT,IT Manager,Pune,High School,17,2024-01-25,59000,1,3,No,Yes,diya.sharma0937@company.com
+EMP0436,Pooja Joshi,24,Female,Marketing,Content Strategist,Mumbai,Bachelor's,3,2017-02-11,58500,4,4,Yes,Yes,pooja.joshi0436@company.com
+EMP0757,Harshitha Nair,42,Female,Finance,Financial Analyst,Hyderabad,High School,5,2019-11-07,69500,2,4,Yes,No,harshitha.nair0757@company.com
+EMP0174,Neha Nair,32,Female,Finance,Finance Manager,Pune,Master's,4,2023-04-17,106500,4,1,No,No,neha.nair0174@company.com
+EMP0970,Sneha Chowdary,35,Male,Marketing,Content Strategist,Kolkata,Master's,0,2022-06-10,64000,3,3,No,No,sneha.chowdary0970@company.com
+EMP0577,Aarav Joshi,38,Male,Finance,Accountant,Mumbai,Master's,17,2015-12-07,82000,3,2,Yes,No,aarav.joshi0577@company.com
+EMP0227,Karthik Das,34,Male,Operations,Logistics Coordinator,Mumbai,Master's,0,2017-09-21,65000,3,3,No,No,karthik.das0227@company.com
+EMP0306,Diya Reddy,41,Female,Sales,Sales Executive,Kolkata,High School,1,2017-04-27,36000,3,4,No,No,diya.reddy0306@company.com
+EMP0032,Vivaan Mehta,28,Male,HR,HR Executive,Pune,Bachelor's,2,2018-06-16,48500,1,3,No,No,vivaan.mehta0032@company.com
+EMP0532,Anil Rao,37,Female,Marketing,Content Strategist,Chennai,Master's,3,2024-06-30,81000,1,1,No,No,anil.rao0532@company.com
+EMP0503,Suresh Singh,24,Male,Finance,Accountant,Pune,Bachelor's,3,2018-09-29,64500,3,3,Yes,No,suresh.singh0503@company.com
+EMP0841,Neha Yadav,31,Male,HR,Recruiter,Chennai,Master's,3,2023-03-03,77500,5,3,No,No,neha.yadav0841@company.com
+EMP0286,Priya Naidu,25,Male,Operations,Operations Manager,Hyderabad,High School,4,2024-01-28,34000,2,4,No,No,priya.naidu0286@company.com
+EMP0497,Diya Nair,33,Male,Sales,Account Executive,Delhi,High School,4,2021-06-25,79000,4,2,Yes,No,diya.nair0497@company.com
+EMP0508,Neha Das,40,Male,Finance,Finance Manager,Chennai,High School,1,2020-12-28,106500,3,3,Yes,No,neha.das0508@company.com
+EMP0939,Aarav Nair,37,Male,HR,HR Manager,Mumbai,Unknown,1,2016-04-15,79000,2,3,No,No,aarav.nair0939@company.com
+EMP0632,Kavya Kumar,42,Male,IT,Software Engineer,Pune,High School,1,2018-05-02,159500,3,3,No,No,kavya.kumar0632@company.com
+EMP0117,Divya Chowdary,32,Female,IT,IT Manager,Bengaluru,Bachelor's,2,2022-06-04,90500,5,1,No,No,divya.chowdary0117@company.com
+EMP0473,Neha Verma,23,Female,Operations,Logistics Coordinator,Mumbai,High School,2,2022-06-30,26000,3,2,No,No,neha.verma0473@company.com
+EMP0641,Lakshmi Rao,32,Female,Marketing,Marketing Manager,Delhi,Bachelor's,11,2024-04-18,70500,5,1,No,No,lakshmi.rao0641@company.com
+EMP0096,Siddharth Das,39,Female,Finance,Accountant,Delhi,PhD,1,2016-07-30,99000,1,3,Yes,No,siddharth.das0096@company.com
+EMP0262,Meera Chowdary,41,Male,IT,Data Analyst,Delhi,Unknown,1,2022-01-16,129500,2,1,No,No,meera.chowdary0262@company.com
+EMP0653,Meera Rao,45,Male,IT,Data Analyst,Delhi,Master's,6,2015-07-23,88000,2,1,Yes,No,meera.rao0653@company.com
+EMP0771,Karthik Joshi,40,Male,IT,System Administrator,Mumbai,PhD,2,2019-05-21,113500,4,4,Yes,Yes,karthik.joshi0771@company.com
+EMP0899,Ananya Naidu,30,Male,Sales,Sales Manager,Delhi,Master's,9,2022-04-02,52500,5,3,Yes,No,ananya.naidu0899@company.com
+EMP0180,Neha Das,37,Female,Marketing,Marketing Manager,Kolkata,Master's,1,2018-01-25,50000,2,3,Yes,No,neha.das0180@company.com
+EMP0103,Siddharth Nair,33,Male,Sales,Account Executive,Kolkata,High School,3,2017-04-28,63000,3,2,Yes,No,siddharth.nair0103@company.com
+EMP0063,Siddharth Naidu,23,Male,Operations,Operations Manager,Bengaluru,High School,2,2018-01-14,46000,5,2,Yes,No,siddharth.naidu0063@company.com
+EMP0205,Vivaan Joshi,28,Female,Operations,Operations Executive,Chennai,Bachelor's,1,2024-01-14,57000,4,2,No,No,vivaan.joshi0205@company.com
+EMP0734,Neha Sharma,32,Male,Sales,Sales Manager,Pune,PhD,2,2017-03-08,46500,1,2,Yes,Yes,neha.sharma0734@company.com
+EMP0704,Kavya Das,40,Female,Finance,Accountant,Chennai,PhD,10,2019-02-21,92500,4,4,No,Yes,kavya.das0704@company.com
+EMP0185,Vivaan Das,37,Female,HR,HR Manager,Mumbai,Master's,1,2024-11-22,75500,1,1,No,No,vivaan.das0185@company.com
+EMP0468,Kavya Singh,35,Male,HR,HR Manager,Mumbai,High School,14,2021-04-09,39000,3,4,No,No,kavya.singh0468@company.com
+EMP0912,Isha Naidu,41,Male,Finance,Finance Manager,Mumbai,High School,1,2020-12-31,111500,4,4,Yes,No,isha.naidu0912@company.com
+EMP0755,Kavya Singh,37,Female,HR,HR Executive,Hyderabad,PhD,16,2020-01-26,77000,5,2,No,Yes,kavya.singh0755@company.com
+EMP0092,Ramesh Das,27,Female,Operations,Operations Manager,Delhi,Unknown,6,2015-03-31,93000,5,4,No,No,ramesh.das0092@company.com
+EMP0968,Harshitha Kumar,44,Female,Marketing,Content Strategist,Delhi,High School,1,2020-04-24,70500,1,3,Yes,No,harshitha.kumar0968@company.com
+EMP0727,Sneha Singh,30,Female,HR,Recruiter,Delhi,Bachelor's,1,2015-02-04,35000,1,3,No,Yes,sneha.singh0727@company.com
+EMP0684,Suresh Joshi,21,Female,Marketing,Content Strategist,Delhi,PhD,0,2021-03-16,64750,5,3,No,No,suresh.joshi0684@company.com
+EMP0845,Siddharth Iyer,33,Male,Finance,Finance Manager,Bengaluru,PhD,0,2023-01-21,109500,3,1,Yes,No,siddharth.iyer0845@company.com
+EMP0751,Sneha Nair,54,Female,HR,HR Executive,Bengaluru,Bachelor's,1,2020-12-21,49500,3,2,No,No,sneha.nair0751@company.com
+EMP0412,Priya Chowdary,29,Female,Finance,Finance Manager,Chennai,High School,8,2020-06-03,100000,4,1,No,No,priya.chowdary0412@company.com
+EMP0347,Karthik Naidu,38,Female,Sales,Sales Executive,Chennai,PhD,1,2022-10-22,72000,5,4,Yes,No,karthik.naidu0347@company.com
+EMP0686,Diya Das,43,Female,Marketing,Marketing Manager,Kolkata,Master's,1,2022-05-14,62500,4,2,Yes,No,diya.das0686@company.com
+EMP0837,Ramesh Joshi,29,Male,Finance,Financial Analyst,Chennai,Unknown,5,2015-12-08,115000,1,3,Yes,No,ramesh.joshi0837@company.com
+EMP0030,Ananya Verma,33,Male,IT,Software Engineer,Bengaluru,Bachelor's,9,2016-01-14,116000,3,2,No,No,ananya.verma0030@company.com
+EMP0055,Diya Das,34,Female,IT,Software Engineer,Pune,Bachelor's,4,2021-06-28,43000,1,2,Yes,No,diya.das0055@company.com
+EMP0513,Ramesh Iyer,24,Male,Finance,Accountant,Chennai,Master's,2,2016-02-27,79000,2,3,Yes,Yes,ramesh.iyer0513@company.com
+EMP0158,Rohan Kumar,42,Female,IT,Data Analyst,Delhi,Unknown,0,2016-05-12,158000,5,3,No,No,rohan.kumar0158@company.com
+EMP0815,Siddharth Rao,23,Female,HR,HR Manager,Pune,High School,2,2019-04-20,71500,2,4,Yes,No,siddharth.rao0815@company.com
+EMP0147,Ramesh Chowdary,50,Female,Marketing,Content Strategist,Pune,Bachelor's,1,2024-02-15,74500,2,1,No,No,ramesh.chowdary0147@company.com
+EMP0222,Divya Das,29,Female,HR,HR Executive,Delhi,Master's,2,2018-10-27,62000,4,4,Yes,No,divya.das0222@company.com
+EMP0702,Anil Das,21,Male,Operations,Logistics Coordinator,Bengaluru,Master's,0,2021-06-04,65000,5,2,No,No,anil.das0702@company.com
+EMP0920,Vijay Sharma,45,Female,Sales,Account Executive,Kolkata,Bachelor's,2,2019-07-23,42000,3,1,Yes,No,vijay.sharma0920@company.com
+EMP0940,Pooja Iyer,35,Female,Finance,Accountant,Pune,PhD,7,2016-01-12,64500,4,4,Yes,No,pooja.iyer0940@company.com
+EMP0737,Vivaan Verma,37,Female,Operations,Operations Manager,Bengaluru,High School,0,2021-06-29,33500,2,1,No,No,vivaan.verma0737@company.com
+EMP0395,Rohan Verma,44,Male,Operations,Logistics Coordinator,Bengaluru,Unknown,0,2015-06-10,87000,5,4,Yes,No,rohan.verma0395@company.com
+EMP0053,Suresh Verma,26,Male,HR,Recruiter,Mumbai,Bachelor's,3,2015-10-09,72500,1,2,Yes,No,suresh.verma0053@company.com
+EMP0674,Meera Naidu,47,Female,Sales,Account Executive,Pune,Master's,0,2016-03-16,58000,3,3,Yes,No,meera.naidu0674@company.com
+EMP0995,Suresh Yadav,39,Female,Operations,Operations Manager,Hyderabad,Bachelor's,1,2019-06-02,29500,5,3,Yes,No,suresh.yadav0995@company.com
+EMP0360,Kavya Nair,34,Female,Marketing,Marketing Manager,Hyderabad,Bachelor's,0,2023-07-20,47000,2,4,No,No,kavya.nair0360@company.com
+EMP0945,Anil Nair,32,Male,Sales,Sales Executive,Hyderabad,Master's,0,2018-07-28,69500,2,1,No,No,anil.nair0945@company.com
+EMP0403,Ananya Das,37,Male,Marketing,Content Strategist,Hyderabad,PhD,6,2021-05-01,55500,2,3,No,No,ananya.das0403@company.com
+EMP0792,Diya Iyer,28,Female,HR,HR Manager,Pune,Unknown,2,2016-12-23,62500,3,4,Yes,Yes,diya.iyer0792@company.com
+EMP0422,Arjun Rao,42,Male,Marketing,Marketing Executive,Chennai,PhD,21,2021-06-16,78000,4,2,Yes,No,arjun.rao0422@company.com
+EMP0449,Divya Gupta,31,Male,IT,IT Manager,Chennai,Bachelor's,4,2018-02-01,144000,4,3,No,Yes,divya.gupta0449@company.com
+EMP0166,Priya Mehta,33,Female,IT,Data Analyst,Mumbai,Master's,12,2018-07-04,143000,5,1,No,No,priya.mehta0166@company.com
+EMP0285,Sneha Reddy,34,Female,HR,HR Executive,Kolkata,High School,1,2017-03-22,74500,1,1,Yes,No,sneha.reddy0285@company.com
+EMP0228,Meera Iyer,39,Female,HR,HR Executive,Kolkata,High School,5,2016-11-15,52500,3,3,Yes,No,meera.iyer0228@company.com
+EMP0354,Sneha Verma,33,Male,Operations,Logistics Coordinator,Kolkata,PhD,5,2020-02-12,91500,3,4,No,No,sneha.verma0354@company.com
+EMP0010,Arjun Patel,21,Male,Marketing,Content Strategist,Kolkata,PhD,0,2016-01-08,82500,5,1,No,No,arjun.patel0010@company.com
+EMP0956,Rahul Reddy,36,Male,Marketing,Marketing Executive,Hyderabad,High School,1,2022-05-25,75000,2,1,Yes,No,rahul.reddy0956@company.com
+EMP0031,Arjun Reddy,44,Male,Marketing,Marketing Manager,Chennai,High School,1,2019-10-18,69000,3,2,No,Yes,arjun.reddy0031@company.com
+EMP0811,Suresh Mehta,37,Male,Sales,Account Executive,Kolkata,Master's,3,2024-02-11,45500,4,2,No,No,suresh.mehta0811@company.com
+EMP0335,Neha Iyer,44,Male,IT,Data Analyst,Delhi,High School,7,2016-02-25,86000,3,3,No,Yes,neha.iyer0335@company.com
+EMP0804,Harshitha Gupta,42,Male,IT,Data Analyst,Hyderabad,Bachelor's,18,2022-11-23,56000,2,2,Yes,No,harshitha.gupta0804@company.com
+EMP0985,Suresh Naidu,33,Female,Sales,Sales Executive,Chennai,High School,0,2018-01-11,78500,3,4,No,No,suresh.naidu0985@company.com
+EMP0518,Anil Chowdary,31,Male,Marketing,Marketing Executive,Hyderabad,Master's,5,2016-01-16,86500,4,4,Yes,No,anil.chowdary0518@company.com
+EMP0198,Pooja Das,31,Male,Operations,Operations Manager,Pune,Bachelor's,6,2016-04-30,37000,1,1,No,No,pooja.das0198@company.com
+EMP0824,Kavya Naidu,38,Male,IT,Data Analyst,Bengaluru,High School,0,2022-11-11,142500,3,4,Yes,Yes,kavya.naidu0824@company.com
+EMP0393,Anil Naidu,47,Male,HR,HR Executive,Unknown,Master's,9,2016-10-06,48500,1,4,No,No,anil.naidu0393@company.com
+EMP0800,Aarav Naidu,34,Male,Marketing,Marketing Manager,Pune,PhD,2,2022-06-07,88500,4,1,Yes,No,aarav.naidu0800@company.com
+EMP0810,Siddharth Mehta,31,Female,Marketing,Content Strategist,Chennai,PhD,10,2022-11-04,64750,5,4,Yes,No,siddharth.mehta0810@company.com
+EMP0648,Arjun Gupta,43,Female,IT,IT Manager,Chennai,High School,3,2024-10-31,150000,3,4,No,No,arjun.gupta0648@company.com
+EMP0547,Rohan Das,33,Male,Operations,Operations Executive,Bengaluru,Bachelor's,1,2015-12-20,84500,3,3,No,Yes,rohan.das0547@company.com
+EMP0511,Diya Nair,32,Male,IT,IT Manager,Kolkata,High School,5,2023-03-20,144500,5,2,Yes,No,diya.nair0511@company.com
+EMP0123,Vijay Nair,35,Male,Marketing,Marketing Executive,Bengaluru,Bachelor's,14,2019-06-10,90500,1,1,Yes,No,vijay.nair0123@company.com
+EMP0379,Vijay Mehta,34,Male,Operations,Operations Executive,Chennai,Bachelor's,9,2018-05-05,72000,1,1,Yes,No,vijay.mehta0379@company.com
+EMP0039,Meera Nair,31,Female,Operations,Operations Manager,Pune,Master's,4,2020-09-08,46500,5,2,Yes,No,meera.nair0039@company.com
+EMP0561,Rohan Nair,31,Male,IT,Software Engineer,Kolkata,High School,8,2022-09-03,109000,5,2,No,No,rohan.nair0561@company.com
+EMP0820,Ramesh Chowdary,25,Male,HR,HR Manager,Chennai,Master's,4,2024-05-22,40000,2,1,No,No,ramesh.chowdary0820@company.com
+EMP0163,Divya Nair,21,Male,Marketing,Marketing Manager,Kolkata,High School,0,2016-09-23,41500,1,1,No,No,divya.nair0163@company.com
+EMP0068,Divya Kumar,26,Female,Marketing,Content Strategist,Hyderabad,PhD,5,2021-10-19,71500,3,4,No,No,divya.kumar0068@company.com
+EMP0125,Aditya Gupta,24,Female,Marketing,Marketing Executive,Hyderabad,PhD,3,2023-07-11,83000,5,3,No,No,aditya.gupta0125@company.com
+EMP0005,Neha Singh,29,Male,Operations,Logistics Coordinator,Delhi,Bachelor's,2,2024-12-05,85000,3,1,Yes,No,neha.singh0005@company.com
+EMP0698,Diya Reddy,38,Male,Operations,Operations Manager,Chennai,Unknown,0,2023-09-12,38500,4,2,No,No,diya.reddy0698@company.com
+EMP0712,Anil Iyer,44,Male,HR,Recruiter,Pune,High School,6,2015-04-12,60500,2,1,Yes,No,anil.iyer0712@company.com
+EMP0781,Arjun Nair,21,Female,Operations,Operations Executive,Chennai,Bachelor's,0,2015-06-30,54000,5,2,No,No,arjun.nair0781@company.com
+EMP0428,Diya Rao,49,Female,IT,Data Analyst,Bengaluru,PhD,5,2018-07-08,78000,3,4,No,No,diya.rao0428@company.com
+EMP0685,Vijay Singh,45,Female,Operations,Operations Manager,Bengaluru,PhD,5,2015-03-27,36000,2,2,No,No,vijay.singh0685@company.com
+EMP0568,Diya Singh,46,Female,Operations,Operations Executive,Bengaluru,Master's,2,2015-08-10,70000,3,4,Yes,No,diya.singh0568@company.com
+EMP0507,Ramesh Nair,27,Female,Marketing,Marketing Manager,Delhi,Bachelor's,0,2015-03-18,44500,3,1,No,No,ramesh.nair0507@company.com
+EMP0933,Suresh Mehta,28,Male,Operations,Logistics Coordinator,Mumbai,Bachelor's,5,2016-06-18,93500,3,2,Yes,No,suresh.mehta0933@company.com
+EMP0400,Harshitha Das,34,Female,Sales,Account Executive,Chennai,High School,4,2020-12-10,52500,4,2,No,No,harshitha.das0400@company.com
+EMP0645,Anil Kumar,37,Female,Operations,Logistics Coordinator,Chennai,PhD,0,2023-12-17,90500,3,3,Yes,No,anil.kumar0645@company.com
+EMP0353,Kavya Joshi,33,Male,Finance,Finance Manager,Chennai,High School,0,2022-04-30,36500,1,3,Yes,No,kavya.joshi0353@company.com
+EMP0863,Sneha Joshi,38,Male,IT,Software Engineer,Bengaluru,Unknown,17,2018-01-07,83500,2,1,Yes,Yes,sneha.joshi0863@company.com
+EMP0678,Ramesh Yadav,46,Female,Operations,Operations Manager,Chennai,Master's,0,2020-02-28,73000,3,3,Yes,No,ramesh.yadav0678@company.com
+EMP0261,Rohan Patel,21,Male,IT,Data Analyst,Chennai,High School,0,2019-04-17,132500,5,2,No,No,rohan.patel0261@company.com
+EMP0334,Lakshmi Singh,28,Male,Operations,Operations Manager,Pune,High School,0,2015-02-27,87000,2,2,No,No,lakshmi.singh0334@company.com
+EMP0154,Rohan Chowdary,47,Female,IT,IT Manager,Bengaluru,PhD,0,2021-05-12,43500,1,2,No,Yes,rohan.chowdary0154@company.com
+EMP0397,Karthik Rao,38,Male,Finance,Finance Manager,Pune,Master's,7,2016-08-07,102500,4,1,Yes,No,karthik.rao0397@company.com
+EMP0502,Rahul Sharma,22,Male,HR,Recruiter,Delhi,PhD,1,2017-08-11,68000,1,2,No,No,rahul.sharma0502@company.com
+EMP0374,Ramesh Joshi,34,Male,HR,Recruiter,Mumbai,PhD,1,2022-01-22,72000,1,2,Yes,Yes,ramesh.joshi0374@company.com
+EMP0313,Neha Naidu,29,Male,Finance,Accountant,Chennai,High School,0,2016-08-30,80250,3,3,No,No,neha.naidu0313@company.com
+EMP0043,Harshitha Reddy,31,Female,HR,HR Executive,Hyderabad,Bachelor's,0,2015-07-09,41500,4,4,No,No,harshitha.reddy0043@company.com
+EMP0780,Aarav Nair,34,Male,HR,HR Executive,Pune,High School,9,2015-03-07,52000,2,1,Yes,No,aarav.nair0780@company.com
+EMP0523,Karthik Reddy,36,Female,Marketing,Content Strategist,Delhi,PhD,2,2021-02-08,64750,3,1,No,No,karthik.reddy0523@company.com
+EMP0668,Kavya Reddy,32,Female,Operations,Operations Executive,Bengaluru,Bachelor's,1,2021-02-19,91500,2,4,Yes,No,kavya.reddy0668@company.com
+EMP0870,Lakshmi Reddy,25,Male,Operations,Operations Manager,Hyderabad,PhD,0,2020-07-20,72500,5,4,No,No,lakshmi.reddy0870@company.com
+EMP0640,Meera Mehta,24,Male,Marketing,Content Strategist,Hyderabad,Bachelor's,3,2024-09-21,34000,2,1,Yes,No,meera.mehta0640@company.com
+EMP0700,Vivaan Mehta,33,Female,IT,IT Manager,Pune,Master's,12,2020-08-31,53000,1,1,Yes,Yes,vivaan.mehta0700@company.com
+EMP0626,Divya Mehta,26,Female,IT,IT Manager,Bengaluru,High School,5,2021-08-17,156500,1,1,Yes,No,divya.mehta0626@company.com
+EMP0652,Neha Kumar,37,Male,IT,Data Analyst,Delhi,Bachelor's,0,2019-05-31,145000,1,4,Yes,No,neha.kumar0652@company.com
+EMP0777,Karthik Reddy,27,Male,IT,Software Engineer,Pune,Master's,2,2020-12-29,128500,2,4,No,Yes,karthik.reddy0777@company.com
+EMP0655,Rahul Singh,36,Female,Operations,Operations Manager,Pune,Bachelor's,6,2019-04-14,34000,3,2,No,Yes,rahul.singh0655@company.com
+EMP0605,Anil Mehta,32,Male,IT,System Administrator,Chennai,Unknown,1,2018-01-16,122000,2,1,Yes,No,anil.mehta0605@company.com
+EMP0446,Suresh Verma,36,Male,Sales,Account Executive,Bengaluru,Bachelor's,12,2021-12-08,46500,5,1,Yes,No,suresh.verma0446@company.com
+EMP0273,Rohan Gupta,35,Male,Sales,Sales Manager,Chennai,PhD,3,2019-01-30,49500,2,3,Yes,No,rohan.gupta0273@company.com
+EMP0902,Kavya Singh,28,Female,Sales,Sales Manager,Kolkata,PhD,2,2023-06-06,43000,3,2,Yes,No,kavya.singh0902@company.com
+EMP0520,Harshitha Chowdary,33,Male,Sales,Sales Executive,Bengaluru,Master's,0,2020-04-30,32000,5,2,Yes,No,harshitha.chowdary0520@company.com
+EMP0378,Aarav Yadav,36,Male,Finance,Financial Analyst,Chennai,Bachelor's,8,2019-06-07,104500,2,4,No,No,aarav.yadav0378@company.com
+EMP0499,Meera Reddy,34,Female,IT,System Administrator,Hyderabad,Bachelor's,9,2019-04-02,138000,1,3,No,No,meera.reddy0499@company.com
+EMP0903,Lakshmi Patel,36,Male,IT,IT Manager,Chennai,Unknown,7,2023-04-25,100000,4,1,No,No,lakshmi.patel0903@company.com
+EMP0651,Ananya Gupta,39,Female,Finance,Financial Analyst,Kolkata,Master's,0,2024-10-17,97000,2,1,No,No,ananya.gupta0651@company.com
+EMP0098,Isha Iyer,33,Female,Marketing,Marketing Executive,Delhi,Unknown,15,2022-04-06,34000,1,1,No,No,isha.iyer0098@company.com
+EMP0129,Isha Gupta,26,Female,Sales,Sales Executive,Bengaluru,Master's,0,2022-12-08,53000,4,4,No,No,isha.gupta0129@company.com
+EMP0545,Aarav Sharma,22,Male,Operations,Logistics Coordinator,Delhi,PhD,1,2017-01-06,46500,1,1,No,No,aarav.sharma0545@company.com
+EMP0380,Aditya Iyer,38,Male,Marketing,Marketing Manager,Pune,Master's,0,2019-06-03,67500,2,4,Yes,Yes,aditya.iyer0380@company.com
+EMP0204,Rohan Iyer,32,Female,Marketing,Content Strategist,Mumbai,Unknown,11,2022-10-23,59000,2,2,No,No,rohan.iyer0204@company.com
+EMP0344,Vivaan Iyer,47,Female,Finance,Accountant,Kolkata,Master's,6,2016-02-13,104000,4,1,Yes,Yes,vivaan.iyer0344@company.com
+EMP0749,Ramesh Patel,41,Female,HR,HR Manager,Unknown,High School,5,2016-02-19,29000,3,2,No,No,ramesh.patel0749@company.com
+EMP0831,Pooja Yadav,31,Male,Operations,Operations Executive,Chennai,High School,3,2019-06-01,63500,2,1,Yes,No,pooja.yadav0831@company.com
+EMP0519,Ananya Mehta,31,Female,HR,HR Executive,Mumbai,Unknown,0,2024-08-28,56000,3,4,No,No,ananya.mehta0519@company.com
+EMP0801,Anil Iyer,35,Female,Finance,Accountant,Chennai,Master's,4,2024-04-21,71000,4,1,Yes,No,anil.iyer0801@company.com
+EMP0489,Vivaan Patel,42,Female,Finance,Accountant,Unknown,PhD,21,2019-09-27,60000,1,1,Yes,No,vivaan.patel0489@company.com
+EMP0238,Harshitha Naidu,43,Female,Finance,Accountant,Pune,PhD,1,2020-11-04,76000,3,1,No,No,harshitha.naidu0238@company.com
+EMP0550,Pooja Joshi,26,Male,HR,Recruiter,Chennai,High School,1,2020-07-08,34000,4,3,Yes,Yes,pooja.joshi0550@company.com
+EMP0401,Divya Joshi,27,Female,Finance,Accountant,Mumbai,High School,6,2024-08-19,42000,1,1,Yes,No,divya.joshi0401@company.com
+EMP0571,Kavya Kumar,31,Male,HR,Recruiter,Hyderabad,PhD,9,2019-08-17,77500,1,4,Yes,No,kavya.kumar0571@company.com
+EMP0233,Meera Yadav,36,Male,Operations,Operations Executive,Pune,Master's,2,2024-03-08,84000,2,3,Yes,No,meera.yadav0233@company.com
+EMP0443,Karthik Verma,35,Male,Finance,Finance Manager,Bengaluru,PhD,14,2018-07-02,114500,3,2,No,Yes,karthik.verma0443@company.com
+EMP0099,Pooja Patel,49,Female,Finance,Accountant,Hyderabad,Master's,3,2016-02-03,54500,5,4,Yes,No,pooja.patel0099@company.com
+EMP0900,Aditya Singh,47,Male,HR,HR Manager,Kolkata,Master's,7,2016-10-28,58500,2,2,Yes,No,aditya.singh0900@company.com
+EMP0947,Harshitha Verma,29,Female,HR,HR Executive,Hyderabad,High School,7,2015-07-23,73500,1,4,Yes,Yes,harshitha.verma0947@company.com
+EMP0512,Lakshmi Naidu,39,Male,Operations,Operations Executive,Bengaluru,High School,1,2020-02-25,65000,5,1,No,No,lakshmi.naidu0512@company.com
+EMP0218,Harshitha Joshi,28,Female,Operations,Operations Executive,Chennai,High School,0,2022-11-18,36500,5,1,Yes,No,harshitha.joshi0218@company.com
+EMP0361,Vijay Singh,42,Male,Operations,Logistics Coordinator,Mumbai,Master's,0,2024-08-26,46500,3,2,Yes,No,vijay.singh0361@company.com
+EMP0559,Suresh Verma,31,Female,Operations,Logistics Coordinator,Kolkata,High School,10,2016-06-18,26000,4,2,Yes,No,suresh.verma0559@company.com
+EMP0760,Kavya Das,43,Male,Sales,Sales Manager,Hyderabad,Bachelor's,5,2018-02-28,78000,4,2,Yes,No,kavya.das0760@company.com
+EMP0993,Isha Rao,25,Male,IT,Data Analyst,Unknown,Master's,2,2020-03-31,145500,5,2,No,Yes,isha.rao0993@company.com
+EMP0226,Divya Nair,46,Female,Sales,Sales Executive,Delhi,Master's,2,2018-12-20,61000,4,4,Yes,No,divya.nair0226@company.com
+EMP0019,Meera Chowdary,35,Male,Sales,Account Executive,Pune,Unknown,0,2019-11-01,48000,1,4,No,No,meera.chowdary0019@company.com
+EMP0169,Siddharth Singh,41,Female,Sales,Sales Executive,Delhi,High School,2,2019-05-30,54000,3,4,No,No,siddharth.singh0169@company.com
+EMP0293,Rahul Yadav,25,Female,Marketing,Marketing Manager,Mumbai,PhD,4,2016-08-05,69000,1,1,Yes,No,rahul.yadav0293@company.com
+EMP0954,Neha Joshi,33,Female,HR,HR Manager,Pune,High School,18,2024-08-31,56000,5,2,No,No,neha.joshi0954@company.com
+EMP0398,Rahul Joshi,36,Male,Finance,Financial Analyst,Chennai,High School,2,2016-06-25,44000,2,4,Yes,No,rahul.joshi0398@company.com
+EMP0541,Arjun Verma,33,Male,Sales,Account Executive,Hyderabad,PhD,0,2017-12-18,74000,4,3,No,No,arjun.verma0541@company.com
+EMP0329,Sneha Kumar,40,Female,Operations,Operations Manager,Hyderabad,Master's,17,2022-05-04,31000,3,3,No,No,sneha.kumar0329@company.com
+EMP0797,Aditya Joshi,27,Male,Finance,Financial Analyst,Delhi,PhD,2,2022-03-10,118500,5,2,Yes,No,aditya.joshi0797@company.com
+EMP0790,Aarav Reddy,25,Female,Marketing,Content Strategist,Delhi,Bachelor's,4,2017-01-21,60500,1,2,Yes,No,aarav.reddy0790@company.com
+EMP0094,Rohan Reddy,33,Female,Finance,Accountant,Bengaluru,PhD,3,2021-07-01,66000,2,2,Yes,Yes,rohan.reddy0094@company.com
+EMP0214,Divya Yadav,28,Female,IT,Software Engineer,Delhi,High School,7,2021-12-05,106500,5,4,Yes,No,divya.yadav0214@company.com
+EMP0338,Divya Verma,21,Male,Finance,Finance Manager,Pune,High School,0,2017-11-13,100500,1,1,Yes,No,divya.verma0338@company.com
+EMP0426,Karthik Iyer,39,Female,Marketing,Marketing Manager,Bengaluru,PhD,0,2022-04-15,75000,4,1,No,No,karthik.iyer0426@company.com
+EMP0826,Meera Gupta,37,Male,Operations,Operations Executive,Delhi,Master's,0,2019-03-23,91500,4,2,Yes,No,meera.gupta0826@company.com
+EMP0619,Harshitha Rao,34,Female,Sales,Sales Executive,Kolkata,PhD,4,2024-05-25,52500,3,4,No,Yes,harshitha.rao0619@company.com
+EMP0116,Divya Reddy,38,Male,IT,System Administrator,Mumbai,Bachelor's,8,2023-09-17,152500,5,1,Yes,No,divya.reddy0116@company.com
+EMP0159,Aditya Iyer,33,Female,Marketing,Marketing Executive,Pune,PhD,8,2021-11-11,91500,5,4,No,No,aditya.iyer0159@company.com
+EMP0408,Siddharth Gupta,21,Male,Sales,Account Executive,Bengaluru,Bachelor's,0,2020-09-22,58500,1,2,Yes,No,siddharth.gupta0408@company.com
+EMP0113,Neha Kumar,28,Female,Marketing,Content Strategist,Kolkata,High School,0,2016-04-15,83000,5,3,Yes,No,neha.kumar0113@company.com
+EMP0037,Priya Joshi,33,Male,Sales,Account Executive,Hyderabad,Bachelor's,3,2019-11-15,47000,3,1,No,No,priya.joshi0037@company.com
+EMP0106,Ramesh Iyer,21,Female,Marketing,Marketing Executive,Pune,High School,0,2021-11-24,33000,1,4,No,No,ramesh.iyer0106@company.com
+EMP0363,Kavya Patel,28,Male,Finance,Accountant,Pune,High School,7,2020-11-11,44000,2,3,Yes,Yes,kavya.patel0363@company.com
+EMP0366,Vivaan Sharma,32,Female,Finance,Finance Manager,Mumbai,PhD,1,2018-07-04,117000,2,3,Yes,No,vivaan.sharma0366@company.com
+EMP0442,Isha Kumar,42,Male,Operations,Operations Executive,Mumbai,PhD,3,2019-04-26,78500,1,2,No,No,isha.kumar0442@company.com
+EMP0566,Rahul Naidu,27,Male,IT,IT Manager,Chennai,Master's,4,2015-01-19,106500,5,2,No,No,rahul.naidu0566@company.com
+EMP0352,Neha Chowdary,34,Male,HR,HR Executive,Kolkata,PhD,1,2020-02-24,53000,4,3,Yes,No,neha.chowdary0352@company.com
+EMP1000,Lakshmi Singh,47,Male,HR,Recruiter,Chennai,High School,11,2016-10-25,52500,1,2,Yes,No,lakshmi.singh1000@company.com
+EMP0250,Siddharth Singh,21,Female,Sales,Sales Manager,Kolkata,PhD,0,2024-09-14,89500,2,2,Yes,No,siddharth.singh0250@company.com
+EMP0873,Vivaan Kumar,45,Male,IT,Data Analyst,Chennai,High School,1,2018-01-12,144500,1,3,No,No,vivaan.kumar0873@company.com
+EMP0635,Isha Rao,33,Female,HR,Recruiter,Chennai,Unknown,1,2024-03-28,70000,3,2,No,No,isha.rao0635@company.com
+EMP0818,Diya Verma,31,Male,IT,IT Manager,Kolkata,PhD,1,2021-06-21,128000,4,3,No,No,diya.verma0818@company.com
+EMP0407,Karthik Yadav,30,Female,Operations,Logistics Coordinator,Delhi,Bachelor's,9,2015-08-24,91000,5,3,Yes,No,karthik.yadav0407@company.com
+EMP0877,Karthik Gupta,22,Male,Finance,Accountant,Chennai,PhD,1,2020-07-24,50000,2,3,Yes,No,karthik.gupta0877@company.com
+EMP0165,Anil Verma,42,Male,Operations,Operations Manager,Hyderabad,PhD,4,2018-05-03,56500,4,4,Yes,No,anil.verma0165@company.com
+EMP0901,Neha Verma,39,Female,HR,HR Manager,Delhi,High School,1,2015-12-15,83500,3,1,No,No,neha.verma0901@company.com
+EMP0836,Divya Joshi,34,Male,Marketing,Content Strategist,Chennai,Master's,2,2018-02-10,38500,3,4,Yes,No,divya.joshi0836@company.com
+EMP0856,Vivaan Gupta,22,Male,Finance,Financial Analyst,Hyderabad,Master's,1,2023-05-06,63000,1,4,No,No,vivaan.gupta0856@company.com
+EMP0084,Suresh Patel,42,Female,Operations,Operations Manager,Delhi,Bachelor's,13,2019-05-01,94000,5,3,Yes,No,suresh.patel0084@company.com
+EMP0907,Ananya Mehta,21,Female,IT,Data Analyst,Delhi,Unknown,0,2018-04-25,59000,2,4,No,No,ananya.mehta0907@company.com
+EMP0296,Rohan Gupta,38,Female,Marketing,Marketing Executive,Kolkata,Unknown,5,2018-10-10,51000,3,2,No,Yes,rohan.gupta0296@company.com
+EMP0071,Aditya Kumar,24,Female,IT,System Administrator,Kolkata,Bachelor's,3,2022-11-19,143000,4,1,Yes,No,aditya.kumar0071@company.com
+EMP0644,Rohan Mehta,40,Female,Operations,Operations Executive,Pune,Master's,4,2018-02-11,86500,3,1,Yes,No,rohan.mehta0644@company.com
+EMP0611,Arjun Naidu,33,Male,Sales,Sales Executive,Chennai,Bachelor's,12,2018-05-20,68000,2,3,Yes,Yes,arjun.naidu0611@company.com
+EMP0721,Divya Iyer,41,Male,Sales,Sales Executive,Bengaluru,Unknown,3,2024-02-11,55000,4,3,No,No,divya.iyer0721@company.com
+EMP0949,Vivaan Nair,22,Male,Finance,Accountant,Delhi,PhD,1,2020-12-25,113000,1,4,No,Yes,vivaan.nair0949@company.com
+EMP0889,Meera Nair,42,Male,IT,IT Manager,Kolkata,Bachelor's,10,2019-10-03,97500,4,4,No,No,meera.nair0889@company.com
+EMP0717,Ananya Das,28,Male,IT,Data Analyst,Delhi,Bachelor's,0,2019-08-18,147000,2,2,No,No,ananya.das0717@company.com
+EMP0744,Priya Singh,37,Female,HR,Recruiter,Pune,PhD,1,2017-04-04,72500,5,3,No,No,priya.singh0744@company.com
+EMP0128,Harshitha Patel,25,Male,Marketing,Marketing Manager,Hyderabad,High School,3,2017-02-10,52500,3,1,Yes,No,harshitha.patel0128@company.com
+EMP0864,Diya Yadav,31,Female,Sales,Account Executive,Chennai,Unknown,8,2023-05-09,45500,4,2,No,No,diya.yadav0864@company.com
+EMP0002,Lakshmi Sharma,31,Male,Sales,Sales Executive,Pune,PhD,1,2016-01-19,39000,2,4,No,Yes,lakshmi.sharma0002@company.com
+EMP0673,Rohan Iyer,35,Male,Sales,Sales Manager,Chennai,PhD,0,2018-05-15,34500,3,1,Yes,No,rohan.iyer0673@company.com
+EMP0540,Meera Das,28,Male,Marketing,Marketing Executive,Pune,PhD,6,2024-05-23,64500,2,2,No,No,meera.das0540@company.com
+EMP0602,Ramesh Yadav,47,Male,Marketing,Content Strategist,Bengaluru,High School,8,2024-09-26,48000,3,2,Yes,Yes,ramesh.yadav0602@company.com
+EMP0309,Kavya Joshi,24,Female,Marketing,Marketing Executive,Chennai,Bachelor's,3,2021-03-17,34000,4,3,Yes,No,kavya.joshi0309@company.com
+EMP0586,Rahul Reddy,37,Male,Finance,Finance Manager,Kolkata,Bachelor's,4,2022-03-25,36500,5,3,No,Yes,rahul.reddy0586@company.com
+EMP0411,Diya Nair,46,Male,Marketing,Marketing Executive,Bengaluru,Unknown,4,2021-04-07,35000,5,3,No,No,diya.nair0411@company.com
+EMP0172,Priya Mehta,33,Male,HR,HR Executive,Mumbai,PhD,11,2019-06-02,49000,5,1,Yes,No,priya.mehta0172@company.com
+EMP0418,Neha Patel,42,Male,HR,Recruiter,Chennai,PhD,3,2018-02-21,50500,4,1,No,No,neha.patel0418@company.com
+EMP0785,Priya Yadav,33,Male,HR,Recruiter,Bengaluru,High School,2,2023-07-17,78000,5,4,No,No,priya.yadav0785@company.com
+EMP0705,Lakshmi Patel,29,Female,Operations,Operations Manager,Unknown,PhD,1,2024-03-28,36000,2,1,Yes,Yes,lakshmi.patel0705@company.com
+EMP0604,Aditya Singh,35,Male,Sales,Sales Manager,Kolkata,High School,14,2018-04-09,59000,5,2,No,Yes,aditya.singh0604@company.com
+EMP0461,Anil Rao,26,Male,IT,Software Engineer,Bengaluru,High School,3,2023-08-27,138500,4,3,Yes,No,anil.rao0461@company.com
+EMP0891,Aarav Mehta,28,Female,HR,HR Manager,Unknown,High School,5,2015-01-12,39500,1,3,No,No,aarav.mehta0891@company.com
+EMP0638,Meera Joshi,33,Male,HR,HR Manager,Mumbai,Bachelor's,6,2020-03-16,55500,3,2,Yes,Yes,meera.joshi0638@company.com
+EMP0316,Harshitha Naidu,29,Male,IT,System Administrator,Mumbai,Master's,2,2018-06-27,73500,4,3,No,No,harshitha.naidu0316@company.com
+EMP0377,Aditya Mehta,35,Male,Operations,Logistics Coordinator,Bengaluru,Master's,8,2015-07-06,74000,3,1,No,No,aditya.mehta0377@company.com
+EMP0525,Rohan Patel,22,Female,Marketing,Marketing Manager,Chennai,Master's,1,2024-01-31,30000,4,4,Yes,No,rohan.patel0525@company.com
+EMP0892,Pooja Joshi,44,Male,HR,HR Manager,Mumbai,Bachelor's,0,2020-02-29,36000,1,2,Yes,No,pooja.joshi0892@company.com
+EMP0439,Arjun Iyer,34,Female,HR,HR Executive,Mumbai,PhD,4,2020-12-31,29000,1,2,Yes,No,arjun.iyer0439@company.com
+EMP0885,Sneha Reddy,27,Male,IT,Software Engineer,Chennai,Bachelor's,6,2021-11-26,80000,2,4,No,No,sneha.reddy0885@company.com
+EMP0151,Arjun Reddy,40,Female,Marketing,Marketing Executive,Pune,Master's,6,2021-02-12,64750,3,4,No,No,arjun.reddy0151@company.com
+EMP0038,Vijay Singh,31,Female,Sales,Account Executive,Hyderabad,High School,0,2024-01-17,59500,3,3,Yes,No,vijay.singh0038@company.com
+EMP0557,Vijay Verma,24,Female,Sales,Sales Manager,Bengaluru,Bachelor's,3,2015-08-18,46500,5,4,Yes,No,vijay.verma0557@company.com
+EMP0842,Kavya Gupta,36,Female,Marketing,Marketing Executive,Kolkata,PhD,7,2015-07-16,41500,4,2,No,Yes,kavya.gupta0842@company.com
+EMP0983,Meera Reddy,40,Male,Finance,Accountant,Chennai,Master's,4,2021-04-08,37000,2,3,Yes,No,meera.reddy0983@company.com
+EMP0410,Rahul Chowdary,21,Female,IT,System Administrator,Chennai,High School,0,2017-07-15,112500,3,2,No,No,rahul.chowdary0410@company.com
+EMP0144,Divya Mehta,33,Male,Operations,Operations Executive,Chennai,PhD,12,2018-04-08,55000,2,1,No,No,divya.mehta0144@company.com
+EMP0527,Pooja Verma,28,Male,HR,HR Manager,Pune,Master's,0,2015-09-13,49000,1,3,Yes,No,pooja.verma0527@company.com
+EMP0882,Pooja Naidu,42,Male,Sales,Account Executive,Kolkata,High School,4,2022-10-05,42000,1,3,Yes,No,pooja.naidu0882@company.com
+EMP0279,Lakshmi Patel,32,Female,Finance,Finance Manager,Delhi,High School,11,2015-12-14,84000,4,2,Yes,No,lakshmi.patel0279@company.com
+EMP0876,Neha Das,40,Male,Finance,Accountant,Hyderabad,Bachelor's,4,2018-08-21,57500,4,3,Yes,No,neha.das0876@company.com
+EMP0209,Diya Rao,21,Female,Finance,Financial Analyst,Chennai,PhD,0,2020-12-25,90000,4,1,No,No,diya.rao0209@company.com
+EMP0441,Aditya Yadav,41,Male,HR,HR Executive,Mumbai,Master's,1,2017-12-27,72000,4,1,Yes,No,aditya.yadav0441@company.com
+EMP0132,Rohan Reddy,28,Female,Marketing,Content Strategist,Chennai,Master's,7,2022-03-20,85000,1,3,No,Yes,rohan.reddy0132@company.com
+EMP0381,Ananya Singh,27,Male,HR,HR Executive,Mumbai,High School,1,2017-06-23,63000,3,4,Yes,No,ananya.singh0381@company.com
+EMP0175,Vijay Sharma,22,Female,IT,Software Engineer,Bengaluru,Bachelor's,0,2019-09-03,110000,1,4,Yes,Yes,vijay.sharma0175@company.com
+EMP0534,Ramesh Reddy,25,Female,HR,HR Manager,Chennai,High School,4,2022-01-27,70000,3,1,No,No,ramesh.reddy0534@company.com
+EMP0271,Ananya Reddy,37,Female,IT,IT Manager,Hyderabad,Master's,0,2018-01-19,102500,1,4,Yes,Yes,ananya.reddy0271@company.com
+EMP0731,Ananya Singh,23,Male,Marketing,Marketing Executive,Pune,Master's,2,2024-11-17,66500,5,4,Yes,No,ananya.singh0731@company.com
+EMP0124,Suresh Patel,31,Male,IT,System Administrator,Delhi,Bachelor's,5,2023-02-27,154500,3,2,Yes,No,suresh.patel0124@company.com
+EMP0139,Siddharth Chowdary,35,Female,Marketing,Marketing Executive,Delhi,Unknown,8,2024-04-26,60500,1,4,No,No,siddharth.chowdary0139@company.com
+EMP0052,Meera Rao,36,Male,IT,IT Manager,Hyderabad,High School,15,2018-02-13,130000,5,1,No,Yes,meera.rao0052@company.com
+EMP0625,Ramesh Yadav,27,Female,Finance,Accountant,Chennai,Bachelor's,1,2021-05-19,92000,5,1,No,No,ramesh.yadav0625@company.com
+EMP0276,Isha Mehta,33,Female,IT,System Administrator,Kolkata,Bachelor's,0,2023-04-18,114500,5,2,Yes,No,isha.mehta0276@company.com
+EMP0991,Ramesh Rao,21,Female,IT,Software Engineer,Hyderabad,High School,0,2021-08-08,99000,4,4,No,No,ramesh.rao0991@company.com
+EMP0343,Vijay Naidu,32,Female,HR,HR Executive,Pune,Bachelor's,0,2023-09-28,57000,4,3,No,No,vijay.naidu0343@company.com
+EMP0257,Suresh Iyer,33,Male,Finance,Accountant,Unknown,Master's,1,2022-09-21,112000,1,3,No,No,suresh.iyer0257@company.com
+EMP0183,Ramesh Patel,27,Male,Finance,Financial Analyst,Chennai,Bachelor's,6,2023-01-17,80250,4,4,No,No,ramesh.patel0183@company.com
+EMP0618,Arjun Gupta,42,Male,HR,HR Manager,Bengaluru,Bachelor's,11,2019-06-29,67500,3,2,No,No,arjun.gupta0618@company.com
+EMP0301,Harshitha Kumar,38,Male,Finance,Financial Analyst,Hyderabad,High School,1,2021-02-14,66500,1,3,Yes,No,harshitha.kumar0301@company.com
+EMP0691,Suresh Naidu,28,Male,Marketing,Marketing Executive,Bengaluru,Bachelor's,0,2020-09-08,37000,3,4,No,No,suresh.naidu0691@company.com
+EMP0787,Sneha Yadav,21,Female,HR,Recruiter,Mumbai,Bachelor's,0,2015-11-22,31000,4,2,Yes,No,sneha.yadav0787@company.com
+EMP0241,Anil Singh,52,Male,Finance,Finance Manager,Bengaluru,High School,0,2019-10-26,68000,5,1,Yes,No,anil.singh0241@company.com
+EMP0231,Priya Iyer,29,Female,Finance,Financial Analyst,Chennai,Bachelor's,1,2016-12-28,116500,3,4,No,No,priya.iyer0231@company.com
+EMP0941,Anil Rao,31,Female,IT,Data Analyst,Delhi,Master's,5,2017-03-21,122000,2,2,No,No,anil.rao0941@company.com
+EMP0327,Anil Singh,32,Female,Finance,Financial Analyst,Pune,Bachelor's,2,2023-04-06,38000,5,4,No,No,anil.singh0327@company.com
+EMP0822,Siddharth Verma,30,Male,HR,Recruiter,Kolkata,PhD,6,2017-05-12,76000,4,3,Yes,No,siddharth.verma0822@company.com
+EMP0459,Pooja Singh,39,Female,Operations,Operations Manager,Kolkata,Unknown,1,2021-10-28,41500,3,4,No,No,pooja.singh0459@company.com
+EMP0682,Anil Joshi,37,Female,Sales,Sales Manager,Kolkata,PhD,4,2015-02-02,31500,5,3,Yes,No,anil.joshi0682@company.com
+EMP0663,Anil Yadav,36,Female,Finance,Accountant,Hyderabad,High School,6,2019-12-14,65000,2,1,No,No,anil.yadav0663@company.com
+EMP0784,Neha Gupta,31,Female,Sales,Account Executive,Delhi,Master's,1,2021-01-05,76000,4,2,No,No,neha.gupta0784@company.com
+EMP0466,Ramesh Das,31,Female,Marketing,Marketing Manager,Kolkata,High School,1,2017-06-23,40500,2,4,No,No,ramesh.das0466@company.com
+EMP0164,Divya Sharma,43,Female,Operations,Operations Executive,Pune,Unknown,4,2023-08-08,65000,3,4,Yes,No,divya.sharma0164@company.com
+EMP0168,Rahul Gupta,43,Female,HR,HR Manager,Chennai,PhD,0,2021-06-24,69000,4,3,No,Yes,rahul.gupta0168@company.com
+EMP0146,Sneha Kumar,40,Male,IT,Software Engineer,Kolkata,Master's,5,2019-01-02,134500,2,1,No,No,sneha.kumar0146@company.com
+EMP0207,Aditya Singh,21,Male,Operations,Logistics Coordinator,Bengaluru,Bachelor's,0,2021-10-05,27500,3,3,Yes,No,aditya.singh0207@company.com
+EMP0501,Divya Mehta,26,Male,Marketing,Content Strategist,Chennai,PhD,0,2017-11-29,66500,5,4,No,No,divya.mehta0501@company.com
+EMP0189,Siddharth Chowdary,37,Female,IT,Data Analyst,Bengaluru,Master's,4,2015-01-28,71000,5,1,No,No,siddharth.chowdary0189@company.com
+EMP0325,Ananya Nair,22,Female,Operations,Operations Executive,Bengaluru,Master's,1,2020-05-27,29000,2,2,Yes,No,ananya.nair0325@company.com
+EMP0658,Sneha Verma,34,Male,Sales,Sales Manager,Bengaluru,PhD,1,2017-08-19,55500,3,4,No,No,sneha.verma0658@company.com
+EMP0762,Pooja Sharma,35,Female,Operations,Operations Manager,Mumbai,Bachelor's,5,2017-05-08,55500,3,1,No,No,pooja.sharma0762@company.com
+EMP0914,Rohan Singh,33,Female,Sales,Account Executive,Chennai,High School,1,2016-09-29,86500,5,4,Yes,No,rohan.singh0914@company.com
+EMP0853,Lakshmi Patel,36,Female,Sales,Sales Manager,Delhi,PhD,8,2020-07-08,37500,1,2,No,No,lakshmi.patel0853@company.com
+EMP0874,Ananya Patel,33,Female,IT,Software Engineer,Chennai,Master's,12,2022-11-29,146000,3,1,Yes,No,ananya.patel0874@company.com
+EMP0871,Karthik Singh,29,Male,Marketing,Content Strategist,Kolkata,PhD,8,2017-04-27,42500,5,3,No,No,karthik.singh0871@company.com
+EMP0921,Pooja Gupta,24,Female,HR,Recruiter,Mumbai,Unknown,0,2017-02-07,51500,2,2,Yes,No,pooja.gupta0921@company.com
+EMP0576,Vivaan Yadav,38,Male,Marketing,Marketing Executive,Hyderabad,PhD,2,2019-09-08,98500,4,1,No,Yes,vivaan.yadav0576@company.com
+EMP0080,Suresh Patel,37,Female,HR,HR Executive,Pune,Master's,2,2020-03-05,81500,5,3,No,No,suresh.patel0080@company.com
+EMP0832,Isha Nair,44,Male,Marketing,Marketing Manager,Delhi,Bachelor's,0,2017-01-07,30000,5,2,Yes,No,isha.nair0832@company.com
+EMP0688,Aarav Mehta,26,Female,IT,Data Analyst,Bengaluru,Bachelor's,5,2017-05-07,106500,2,1,Yes,No,aarav.mehta0688@company.com
+EMP0929,Neha Joshi,21,Male,IT,System Administrator,Chennai,PhD,0,2018-10-04,60000,2,4,Yes,No,neha.joshi0929@company.com
+EMP0868,Ananya Mehta,39,Female,HR,HR Executive,Hyderabad,High School,6,2019-09-09,56000,4,1,No,No,ananya.mehta0868@company.com
+EMP0230,Isha Nair,33,Female,Marketing,Content Strategist,Kolkata,Bachelor's,8,2024-01-07,64750,3,3,Yes,No,isha.nair0230@company.com
+EMP0724,Priya Singh,39,Female,IT,Data Analyst,Chennai,Master's,2,2022-06-05,157500,1,2,Yes,No,priya.singh0724@company.com
+EMP0799,Sneha Sharma,35,Male,Operations,Operations Executive,Bengaluru,PhD,3,2017-09-19,58000,2,3,Yes,No,sneha.sharma0799@company.com
+EMP0741,Sneha Joshi,21,Female,Marketing,Marketing Executive,Pune,PhD,0,2022-02-23,65500,2,2,Yes,Yes,sneha.joshi0741@company.com
+EMP0101,Sneha Mehta,36,Male,HR,HR Manager,Hyderabad,Master's,3,2016-02-11,83500,2,1,No,Yes,sneha.mehta0101@company.com
+EMP0291,Siddharth Gupta,34,Male,Finance,Finance Manager,Mumbai,Bachelor's,1,2019-01-04,100000,3,1,Yes,No,siddharth.gupta0291@company.com
+EMP0445,Anil Yadav,35,Male,HR,HR Executive,Bengaluru,Unknown,5,2015-06-22,61000,2,2,No,No,anil.yadav0445@company.com
+EMP0972,Meera Mehta,26,Male,Sales,Sales Executive,Pune,High School,3,2021-06-23,73000,2,4,Yes,No,meera.mehta0972@company.com
+EMP0054,Rahul Chowdary,30,Female,HR,HR Manager,Kolkata,Master's,1,2022-07-05,34500,2,1,Yes,No,rahul.chowdary0054@company.com
+EMP0740,Lakshmi Nair,35,Male,Operations,Logistics Coordinator,Delhi,High School,14,2023-10-12,26500,1,1,Yes,No,lakshmi.nair0740@company.com
+EMP0392,Rohan Chowdary,27,Male,Finance,Finance Manager,Mumbai,High School,3,2015-01-28,77500,5,3,Yes,Yes,rohan.chowdary0392@company.com
+EMP0988,Arjun Naidu,28,Male,Sales,Sales Executive,Mumbai,High School,5,2016-09-18,64000,4,1,No,No,arjun.naidu0988@company.com
+EMP0210,Vivaan Kumar,33,Male,IT,Data Analyst,Delhi,Master's,2,2019-02-27,106500,5,4,No,No,vivaan.kumar0210@company.com
+EMP0667,Priya Patel,28,Male,Sales,Account Executive,Kolkata,High School,7,2021-12-24,86500,3,3,Yes,No,priya.patel0667@company.com
+EMP0252,Suresh Patel,46,Male,HR,HR Manager,Mumbai,Bachelor's,0,2015-08-31,84500,3,2,No,No,suresh.patel0252@company.com
+EMP0500,Rahul Verma,31,Male,Marketing,Content Strategist,Chennai,Unknown,0,2020-11-18,44500,4,3,No,No,rahul.verma0500@company.com
+EMP0476,Lakshmi Iyer,35,Female,Marketing,Marketing Manager,Hyderabad,PhD,5,2015-03-30,64750,2,1,No,No,lakshmi.iyer0476@company.com
+EMP0671,Meera Mehta,25,Male,Marketing,Marketing Manager,Hyderabad,PhD,4,2019-09-29,36000,1,1,No,No,meera.mehta0671@company.com
+EMP0272,Neha Naidu,30,Male,IT,Data Analyst,Pune,High School,1,2017-11-10,132500,1,1,Yes,Yes,neha.naidu0272@company.com
+EMP0045,Lakshmi Nair,33,Female,Finance,Accountant,Chennai,PhD,1,2023-12-27,74000,3,4,Yes,No,lakshmi.nair0045@company.com
+EMP0114,Priya Mehta,39,Male,HR,HR Manager,Mumbai,Bachelor's,5,2022-11-18,56000,5,4,Yes,No,priya.mehta0114@company.com
+EMP0025,Neha Kumar,39,Male,Operations,Operations Executive,Chennai,High School,13,2019-07-12,33000,4,3,No,No,neha.kumar0025@company.com
+EMP0212,Karthik Patel,23,Female,Finance,Accountant,Mumbai,High School,2,2023-03-21,102500,5,1,Yes,Yes,karthik.patel0212@company.com
+EMP0621,Aditya Yadav,36,Male,Sales,Sales Executive,Mumbai,PhD,3,2023-04-11,28000,5,3,Yes,No,aditya.yadav0621@company.com
+EMP0170,Rohan Rao,21,Female,IT,Software Engineer,Kolkata,PhD,0,2024-07-02,52500,3,1,No,No,rohan.rao0170@company.com
+EMP0592,Diya Patel,38,Female,Operations,Logistics Coordinator,Unknown,High School,6,2018-04-25,58000,4,1,Yes,No,diya.patel0592@company.com
+EMP0996,Sneha Das,31,Male,Operations,Operations Manager,Delhi,High School,3,2021-08-08,91500,2,2,Yes,Yes,sneha.das0996@company.com
+EMP0597,Meera Patel,34,Male,HR,Recruiter,Mumbai,Bachelor's,2,2019-10-03,69500,3,4,No,No,meera.patel0597@company.com
+EMP0521,Pooja Reddy,28,Female,Finance,Finance Manager,Chennai,PhD,7,2023-12-08,44000,4,4,Yes,Yes,pooja.reddy0521@company.com
+EMP0033,Siddharth Gupta,40,Male,Marketing,Marketing Manager,Hyderabad,High School,9,2016-09-25,94500,2,3,No,No,siddharth.gupta0033@company.com
+EMP0612,Ananya Mehta,37,Female,Sales,Sales Executive,Mumbai,Bachelor's,3,2024-06-26,73500,5,1,Yes,No,ananya.mehta0612@company.com
+EMP0110,Ramesh Yadav,23,Male,Operations,Operations Manager,Bengaluru,High School,2,2019-03-14,91500,1,4,Yes,No,ramesh.yadav0110@company.com
+EMP0137,Lakshmi Joshi,32,Male,Finance,Financial Analyst,Kolkata,Bachelor's,0,2023-09-23,67000,5,2,No,No,lakshmi.joshi0137@company.com
+EMP0331,Priya Joshi,34,Female,Sales,Sales Executive,Mumbai,Master's,5,2016-07-16,89500,2,1,No,No,priya.joshi0331@company.com
+EMP0223,Neha Das,42,Male,IT,IT Manager,Kolkata,Master's,3,2019-11-04,62000,2,1,Yes,No,neha.das0223@company.com
+EMP0029,Ananya Iyer,33,Male,Sales,Sales Executive,Pune,Master's,2,2023-04-29,60500,2,3,No,No,ananya.iyer0029@company.com
+EMP0288,Suresh Iyer,40,Female,Sales,Account Executive,Hyderabad,PhD,1,2021-12-11,65000,1,1,No,No,suresh.iyer0288@company.com
+EMP0723,Pooja Rao,31,Female,Operations,Operations Executive,Mumbai,Master's,2,2024-04-24,34500,3,3,No,No,pooja.rao0723@company.com
+EMP0056,Arjun Verma,43,Female,Operations,Operations Manager,Chennai,PhD,0,2024-07-14,72500,3,1,No,No,arjun.verma0056@company.com
+EMP0999,Rohan Singh,35,Male,IT,Software Engineer,Bengaluru,PhD,10,2022-11-01,93500,4,3,Yes,No,rohan.singh0999@company.com
+EMP0927,Kavya Sharma,31,Female,Finance,Finance Manager,Kolkata,Bachelor's,8,2022-11-22,101500,5,3,No,No,kavya.sharma0927@company.com
+EMP0049,Kavya Joshi,33,Male,Finance,Accountant,Hyderabad,Bachelor's,6,2018-12-11,60000,3,4,No,Yes,kavya.joshi0049@company.com
+EMP0930,Kavya Gupta,27,Female,Marketing,Content Strategist,Bengaluru,Bachelor's,1,2016-06-11,95500,4,2,Yes,No,kavya.gupta0930@company.com
+EMP0643,Vivaan Yadav,31,Female,Finance,Financial Analyst,Bengaluru,High School,1,2017-11-07,80250,3,4,No,Yes,vivaan.yadav0643@company.com
+EMP0546,Rahul Verma,25,Male,IT,Data Analyst,Chennai,High School,4,2023-02-18,73500,1,2,Yes,No,rahul.verma0546@company.com
+EMP0478,Ramesh Patel,36,Male,HR,HR Executive,Pune,PhD,0,2018-10-31,79000,5,2,No,No,ramesh.patel0478@company.com
+EMP0548,Ananya Joshi,38,Female,Operations,Operations Executive,Bengaluru,Unknown,0,2022-03-01,56500,1,3,Yes,No,ananya.joshi0548@company.com
+EMP0064,Neha Iyer,38,Male,HR,Recruiter,Bengaluru,Unknown,2,2020-06-06,43500,3,2,No,No,neha.iyer0064@company.com
+EMP0414,Vijay Nair,33,Male,HR,HR Manager,Chennai,Bachelor's,0,2016-01-16,50500,4,3,No,No,vijay.nair0414@company.com
+EMP0385,Harshitha Naidu,29,Male,Finance,Financial Analyst,Pune,High School,5,2019-01-09,100500,3,2,Yes,No,harshitha.naidu0385@company.com
+EMP0323,Diya Rao,29,Female,Marketing,Marketing Executive,Hyderabad,Master's,3,2017-07-05,47500,4,3,Yes,No,diya.rao0323@company.com
+EMP0452,Lakshmi Reddy,26,Male,Finance,Finance Manager,Kolkata,Bachelor's,1,2018-08-12,44000,2,1,Yes,No,lakshmi.reddy0452@company.com
+EMP0803,Anil Joshi,40,Female,Finance,Accountant,Pune,Master's,19,2016-02-01,40500,4,2,Yes,No,anil.joshi0803@company.com
+EMP0235,Aditya Naidu,30,Male,Operations,Logistics Coordinator,Pune,Master's,9,2021-08-29,69500,2,1,No,Yes,aditya.naidu0235@company.com
+EMP0657,Rahul Das,29,Female,HR,HR Manager,Pune,Master's,1,2022-10-09,50500,1,1,Yes,No,rahul.das0657@company.com
+EMP0558,Vivaan Patel,21,Female,Operations,Logistics Coordinator,Pune,High School,0,2017-08-12,89500,4,1,Yes,No,vivaan.patel0558@company.com
+EMP0463,Harshitha Gupta,34,Female,Operations,Operations Executive,Kolkata,High School,2,2023-02-11,47500,5,3,Yes,No,harshitha.gupta0463@company.com
+EMP0425,Pooja Rao,45,Female,Operations,Operations Manager,Delhi,PhD,1,2017-11-30,50000,1,3,Yes,No,pooja.rao0425@company.com
+EMP0905,Meera Verma,33,Female,HR,HR Manager,Mumbai,Bachelor's,3,2018-04-06,48500,5,1,Yes,No,meera.verma0905@company.com
+EMP0304,Vijay Rao,33,Female,HR,HR Manager,Bengaluru,Bachelor's,12,2022-10-26,59500,1,1,No,No,vijay.rao0304@company.com
+EMP0910,Ramesh Verma,27,Male,Marketing,Content Strategist,Pune,Bachelor's,1,2017-12-12,91000,5,1,Yes,No,ramesh.verma0910@company.com
+EMP0690,Ramesh Naidu,46,Male,HR,Recruiter,Hyderabad,PhD,1,2024-10-18,56000,1,1,Yes,No,ramesh.naidu0690@company.com
+EMP0220,Anil Das,35,Male,IT,Software Engineer,Bengaluru,Unknown,1,2017-04-28,110000,5,2,No,No,anil.das0220@company.com
+EMP0895,Lakshmi Iyer,38,Female,HR,HR Manager,Hyderabad,Master's,2,2023-05-04,56000,4,1,No,No,lakshmi.iyer0895@company.com
+EMP0297,Kavya Iyer,53,Female,HR,Recruiter,Mumbai,Bachelor's,2,2021-08-09,74000,1,4,Yes,No,kavya.iyer0297@company.com
+EMP0022,Vivaan Gupta,40,Female,Finance,Accountant,Delhi,PhD,2,2024-09-11,69000,3,4,No,Yes,vivaan.gupta0022@company.com
+EMP0761,Lakshmi Chowdary,32,Female,Operations,Logistics Coordinator,Bengaluru,High School,10,2017-05-09,58000,3,2,No,No,lakshmi.chowdary0761@company.com
+EMP0421,Anil Mehta,22,Female,HR,HR Manager,Kolkata,PhD,1,2019-10-03,40000,3,4,Yes,Yes,anil.mehta0421@company.com
+EMP0326,Ramesh Patel,33,Male,Sales,Account Executive,Pune,PhD,0,2019-07-14,54000,3,3,No,Yes,ramesh.patel0326@company.com
+EMP0200,Ramesh Joshi,37,Male,HR,Recruiter,Mumbai,Bachelor's,1,2023-08-02,34000,1,1,Yes,No,ramesh.joshi0200@company.com
+EMP0451,Kavya Singh,45,Female,Operations,Operations Executive,Bengaluru,Bachelor's,2,2022-05-20,92500,5,3,No,No,kavya.singh0451@company.com
+EMP0138,Pooja Naidu,24,Male,Sales,Account Executive,Bengaluru,High School,0,2020-05-22,81500,2,3,No,Yes,pooja.naidu0138@company.com
+EMP0537,Aarav Iyer,27,Female,Operations,Operations Manager,Delhi,Bachelor's,6,2024-01-27,76500,5,1,No,No,aarav.iyer0537@company.com
+EMP0697,Lakshmi Patel,31,Female,IT,Software Engineer,Hyderabad,Bachelor's,0,2024-04-10,73500,5,4,No,No,lakshmi.patel0697@company.com
+EMP0647,Suresh Joshi,34,Male,HR,HR Manager,Bengaluru,High School,7,2022-01-30,46000,4,4,No,No,suresh.joshi0647@company.com
+EMP0812,Sneha Joshi,23,Female,Finance,Finance Manager,Pune,High School,1,2021-11-14,102000,4,3,Yes,No,sneha.joshi0812@company.com
+EMP0629,Isha Joshi,40,Female,HR,HR Executive,Bengaluru,High School,4,2021-01-14,46500,4,1,No,No,isha.joshi0629@company.com
+EMP0213,Rohan Kumar,41,Male,Operations,Operations Executive,Pune,Bachelor's,1,2023-07-28,25000,1,2,No,No,rohan.kumar0213@company.com
+EMP0987,Diya Iyer,21,Male,HR,Recruiter,Kolkata,PhD,0,2022-03-05,76500,5,2,Yes,No,diya.iyer0987@company.com
+EMP0960,Lakshmi Chowdary,51,Female,HR,HR Manager,Bengaluru,High School,13,2015-04-28,55000,5,1,No,No,lakshmi.chowdary0960@company.com
+EMP0506,Priya Chowdary,32,Female,Operations,Operations Manager,Pune,High School,11,2024-09-13,62500,3,3,No,No,priya.chowdary0506@company.com
+EMP0838,Lakshmi Gupta,30,Female,Operations,Operations Manager,Bengaluru,Bachelor's,5,2021-04-27,71000,3,4,No,Yes,lakshmi.gupta0838@company.com
+EMP0232,Rahul Gupta,26,Male,Finance,Financial Analyst,Pune,PhD,0,2016-04-11,114000,2,4,No,No,rahul.gupta0232@company.com
+EMP0406,Siddharth Mehta,33,Male,Marketing,Content Strategist,Chennai,Unknown,0,2015-12-28,34000,4,4,No,Yes,siddharth.mehta0406@company.com
+EMP0730,Ramesh Gupta,31,Male,Marketing,Marketing Executive,Chennai,Bachelor's,6,2022-05-26,81500,1,2,No,No,ramesh.gupta0730@company.com
+EMP0569,Karthik Gupta,39,Male,Sales,Account Executive,Hyderabad,High School,6,2015-08-03,85000,1,2,No,No,karthik.gupta0569@company.com
+EMP0318,Lakshmi Das,40,Male,Marketing,Marketing Executive,Kolkata,High School,12,2015-09-26,51500,2,2,Yes,Yes,lakshmi.das0318@company.com
+EMP0184,Priya Iyer,34,Male,Operations,Operations Executive,Kolkata,Unknown,0,2023-06-24,92000,5,2,Yes,No,priya.iyer0184@company.com
+EMP0880,Aditya Rao,34,Male,Operations,Operations Executive,Pune,High School,2,2016-06-25,42000,1,1,No,No,aditya.rao0880@company.com
+EMP0878,Kavya Singh,35,Male,IT,Data Analyst,Mumbai,Unknown,1,2024-12-04,61000,4,2,No,Yes,kavya.singh0878@company.com
+EMP0694,Meera Joshi,32,Female,Marketing,Content Strategist,Hyderabad,Master's,1,2023-10-30,45500,1,4,Yes,No,meera.joshi0694@company.com
+EMP0610,Rahul Naidu,40,Male,Sales,Sales Manager,Kolkata,High School,0,2023-06-30,53000,4,1,No,No,rahul.naidu0610@company.com
+EMP0627,Aarav Nair,35,Female,IT,System Administrator,Delhi,PhD,12,2024-01-29,129000,3,3,No,No,aarav.nair0627@company.com
+EMP0486,Isha Kumar,24,Female,Finance,Finance Manager,Hyderabad,High School,0,2020-06-29,93000,5,4,No,No,isha.kumar0486@company.com
+EMP0631,Meera Singh,29,Female,HR,Recruiter,Pune,High School,8,2018-05-11,48500,5,2,No,No,meera.singh0631@company.com
+EMP0021,Pooja Sharma,41,Male,Finance,Finance Manager,Kolkata,Bachelor's,8,2016-02-06,39000,2,4,No,Yes,pooja.sharma0021@company.com
+EMP0171,Pooja Iyer,45,Male,Sales,Account Executive,Hyderabad,PhD,3,2021-04-20,37500,5,3,Yes,No,pooja.iyer0171@company.com
+EMP0402,Priya Joshi,29,Female,Finance,Finance Manager,Delhi,Bachelor's,3,2017-04-21,93000,4,3,No,No,priya.joshi0402@company.com
+EMP0567,Rahul Naidu,35,Male,Operations,Logistics Coordinator,Pune,PhD,5,2017-05-02,44000,4,2,Yes,No,rahul.naidu0567@company.com
+EMP0177,Rahul Joshi,35,Female,IT,IT Manager,Kolkata,High School,1,2016-09-12,89500,2,2,No,No,rahul.joshi0177@company.com
+EMP0328,Ramesh Gupta,34,Female,Marketing,Content Strategist,Delhi,PhD,1,2024-06-24,41500,2,3,Yes,No,ramesh.gupta0328@company.com
+EMP0707,Arjun Mehta,30,Female,Marketing,Content Strategist,Bengaluru,Master's,3,2015-06-14,66500,3,4,Yes,No,arjun.mehta0707@company.com
+EMP0199,Pooja Das,21,Male,Finance,Finance Manager,Mumbai,PhD,0,2023-01-24,81000,3,2,No,Yes,pooja.das0199@company.com
+EMP0471,Siddharth Patel,33,Female,Operations,Operations Executive,Delhi,Master's,1,2016-04-05,76500,1,3,No,No,siddharth.patel0471@company.com
+EMP0851,Rahul Iyer,33,Male,Sales,Account Executive,Hyderabad,PhD,0,2022-01-29,61500,1,3,Yes,No,rahul.iyer0851@company.com
+EMP0866,Aditya Naidu,28,Male,Operations,Operations Manager,Pune,High School,5,2017-05-10,65500,1,2,Yes,No,aditya.naidu0866@company.com
+EMP0695,Aditya Reddy,30,Female,Sales,Account Executive,Bengaluru,PhD,9,2024-01-16,58500,2,4,Yes,No,aditya.reddy0695@company.com
+EMP0267,Lakshmi Joshi,28,Female,Finance,Finance Manager,Pune,PhD,6,2018-03-19,88000,1,2,No,No,lakshmi.joshi0267@company.com
+EMP0616,Isha Iyer,42,Female,IT,IT Manager,Unknown,PhD,1,2016-04-18,86000,3,4,Yes,No,isha.iyer0616@company.com
+EMP0733,Vijay Kumar,29,Male,Finance,Financial Analyst,Bengaluru,PhD,4,2020-10-19,99500,5,4,No,No,vijay.kumar0733@company.com
+EMP0493,Rohan Gupta,34,Male,Marketing,Marketing Manager,Hyderabad,Master's,0,2024-09-03,40500,3,4,No,No,rohan.gupta0493@company.com
+EMP0131,Ramesh Patel,34,Female,IT,Data Analyst,Bengaluru,PhD,0,2018-09-27,49500,2,1,No,No,ramesh.patel0131@company.com
+EMP0339,Ananya Yadav,28,Male,Finance,Financial Analyst,Mumbai,High School,7,2019-04-07,45500,3,4,Yes,No,ananya.yadav0339@company.com
+EMP0875,Karthik Rao,31,Male,IT,Data Analyst,Chennai,High School,9,2023-03-12,155500,4,3,Yes,No,karthik.rao0875@company.com
+EMP0490,Meera Nair,23,Female,Marketing,Marketing Manager,Delhi,Bachelor's,2,2021-02-16,39000,4,2,No,No,meera.nair0490@company.com
+EMP0573,Vivaan Rao,23,Male,IT,Data Analyst,Delhi,PhD,2,2015-05-12,123000,4,4,Yes,No,vivaan.rao0573@company.com
+EMP0607,Lakshmi Naidu,40,Female,Marketing,Marketing Manager,Hyderabad,High School,3,2022-09-25,88000,1,2,Yes,No,lakshmi.naidu0607@company.com
+EMP0194,Aditya Chowdary,24,Male,Operations,Operations Executive,Hyderabad,Unknown,3,2023-01-15,65500,5,4,No,No,aditya.chowdary0194@company.com
+EMP0141,Anil Yadav,38,Female,IT,IT Manager,Chennai,High School,1,2022-10-22,139500,1,1,No,No,anil.yadav0141@company.com
+EMP0417,Vivaan Yadav,32,Female,Marketing,Marketing Executive,Chennai,Master's,1,2023-07-28,89500,4,3,No,No,vivaan.yadav0417@company.com
+EMP0661,Ananya Nair,37,Female,IT,System Administrator,Mumbai,Master's,12,2021-11-15,139500,4,2,No,No,ananya.nair0661@company.com
+EMP0477,Siddharth Rao,38,Male,Operations,Operations Manager,Pune,Master's,1,2018-12-26,68500,4,1,No,Yes,siddharth.rao0477@company.com
+EMP0715,Arjun Naidu,23,Male,Marketing,Content Strategist,Bengaluru,Bachelor's,0,2019-04-14,48000,2,3,Yes,No,arjun.naidu0715@company.com
+EMP0153,Aarav Patel,22,Female,Marketing,Marketing Manager,Delhi,Bachelor's,1,2022-08-14,64750,1,2,No,No,aarav.patel0153@company.com
+EMP0850,Siddharth Naidu,37,Female,IT,Software Engineer,Bengaluru,PhD,16,2018-10-16,149500,3,3,Yes,No,siddharth.naidu0850@company.com
+EMP0924,Ramesh Joshi,44,Female,Marketing,Content Strategist,Pune,High School,8,2019-04-12,49500,1,1,Yes,Yes,ramesh.joshi0924@company.com
+EMP0011,Pooja Sharma,33,Male,Finance,Finance Manager,Pune,Master's,6,2020-04-01,79500,3,1,No,No,pooja.sharma0011@company.com
+EMP0270,Sneha Rao,33,Male,Operations,Operations Executive,Bengaluru,Bachelor's,6,2016-11-02,59500,3,1,Yes,No,sneha.rao0270@company.com
+EMP0097,Ananya Das,47,Female,Finance,Financial Analyst,Delhi,Bachelor's,6,2022-07-18,98500,4,1,No,No,ananya.das0097@company.com
+EMP0211,Neha Kumar,32,Female,HR,HR Executive,Chennai,Master's,4,2018-09-13,41000,3,4,No,Yes,neha.kumar0211@company.com
+EMP0753,Lakshmi Mehta,41,Female,Marketing,Content Strategist,Chennai,PhD,0,2023-06-05,91500,2,3,No,No,lakshmi.mehta0753@company.com
+EMP0570,Vijay Nair,36,Male,Marketing,Marketing Manager,Kolkata,High School,1,2018-08-28,59000,3,2,Yes,No,vijay.nair0570@company.com
+EMP0814,Siddharth Kumar,39,Male,Finance,Accountant,Mumbai,High School,8,2020-05-28,91000,3,4,Yes,No,siddharth.kumar0814@company.com
+EMP0776,Ananya Gupta,41,Male,Operations,Operations Manager,Kolkata,High School,0,2016-07-28,57500,5,1,Yes,No,ananya.gupta0776@company.com
+EMP0872,Arjun Gupta,38,Male,HR,HR Manager,Delhi,Bachelor's,3,2022-12-11,43000,3,1,Yes,No,arjun.gupta0872@company.com
+EMP0549,Ananya Rao,40,Male,Finance,Financial Analyst,Hyderabad,High School,5,2018-09-24,119500,4,2,No,No,ananya.rao0549@company.com
+EMP0969,Arjun Naidu,39,Female,Marketing,Marketing Manager,Kolkata,Master's,10,2016-11-16,82500,4,4,No,No,arjun.naidu0969@company.com
+EMP0533,Anil Reddy,32,Male,Operations,Operations Manager,Bengaluru,Master's,0,2016-04-08,65000,4,1,Yes,No,anil.reddy0533@company.com
+EMP0959,Arjun Patel,41,Female,Operations,Operations Manager,Delhi,High School,1,2024-10-02,65000,2,1,No,No,arjun.patel0959@company.com
+EMP0333,Meera Das,28,Female,Sales,Sales Executive,Hyderabad,PhD,7,2021-11-21,53000,1,1,Yes,No,meera.das0333@company.com
+EMP0076,Karthik Nair,39,Female,Finance,Financial Analyst,Pune,Unknown,16,2018-08-08,91500,3,4,Yes,No,karthik.nair0076@company.com
+EMP0713,Pooja Gupta,40,Male,Finance,Finance Manager,Bengaluru,Bachelor's,7,2015-03-18,45000,2,4,Yes,Yes,pooja.gupta0713@company.com
+EMP0078,Suresh Chowdary,34,Male,Marketing,Content Strategist,Mumbai,Master's,0,2021-12-25,82500,5,2,No,No,suresh.chowdary0078@company.com
+EMP0264,Kavya Iyer,26,Male,Marketing,Marketing Manager,Kolkata,Bachelor's,0,2020-09-18,43000,4,4,Yes,Yes,kavya.iyer0264@company.com
+EMP0958,Isha Singh,40,Female,HR,HR Executive,Mumbai,High School,2,2019-01-29,49500,3,4,Yes,No,isha.singh0958@company.com
+EMP0515,Pooja Mehta,33,Female,Marketing,Marketing Manager,Bengaluru,Bachelor's,12,2020-10-06,37000,3,2,Yes,No,pooja.mehta0515@company.com
+EMP0966,Siddharth Gupta,32,Female,Operations,Operations Manager,Pune,High School,0,2024-07-24,88000,2,2,No,No,siddharth.gupta0966@company.com
+EMP0470,Isha Patel,43,Female,IT,Data Analyst,Delhi,Bachelor's,18,2018-12-03,113500,2,3,Yes,No,isha.patel0470@company.com
+EMP0565,Karthik Verma,33,Male,Marketing,Content Strategist,Pune,PhD,10,2019-08-15,64750,5,1,No,No,karthik.verma0565@company.com
+EMP0775,Rohan Nair,35,Female,Sales,Sales Manager,Hyderabad,PhD,0,2016-04-14,71000,1,1,Yes,No,rohan.nair0775@company.com
+EMP0462,Siddharth Kumar,30,Female,HR,HR Manager,Kolkata,Master's,2,2019-02-12,78500,1,4,Yes,No,siddharth.kumar0462@company.com
+EMP0254,Priya Sharma,32,Male,Operations,Operations Manager,Pune,PhD,5,2020-02-06,91500,3,1,No,No,priya.sharma0254@company.com
+EMP0979,Suresh Das,36,Female,Finance,Financial Analyst,Hyderabad,High School,3,2017-10-15,103500,3,3,No,No,suresh.das0979@company.com
+EMP0772,Vivaan Kumar,37,Male,Operations,Logistics Coordinator,Bengaluru,Master's,8,2016-01-27,52500,1,2,No,No,vivaan.kumar0772@company.com
+EMP0846,Karthik Verma,33,Male,Sales,Account Executive,Pune,Master's,9,2017-09-10,86000,5,4,Yes,No,karthik.verma0846@company.com
+EMP0370,Karthik Joshi,28,Female,HR,Recruiter,Delhi,Master's,7,2015-10-07,72500,2,2,No,Yes,karthik.joshi0370@company.com
+EMP0322,Suresh Joshi,44,Male,Operations,Operations Executive,Kolkata,High School,12,2022-08-07,39000,4,2,Yes,No,suresh.joshi0322@company.com
+EMP0696,Rohan Verma,26,Female,Finance,Accountant,Hyderabad,PhD,4,2022-05-28,113000,5,3,No,No,rohan.verma0696@company.com
+EMP0152,Vivaan Mehta,28,Female,HR,Recruiter,Bengaluru,High School,7,2019-12-24,56000,1,4,No,No,vivaan.mehta0152@company.com
+EMP0975,Rohan Chowdary,33,Male,Sales,Sales Executive,Chennai,Master's,12,2020-08-05,85000,5,2,No,No,rohan.chowdary0975@company.com
+EMP0303,Meera Gupta,32,Female,Marketing,Marketing Manager,Mumbai,High School,1,2020-05-31,79000,1,3,Yes,No,meera.gupta0303@company.com
+EMP0191,Siddharth Patel,21,Female,Operations,Operations Manager,Mumbai,PhD,0,2019-02-14,68000,5,3,No,No,siddharth.patel0191@company.com
+EMP0587,Priya Yadav,31,Female,Marketing,Content Strategist,Hyderabad,Master's,9,2022-05-09,75000,5,2,No,No,priya.yadav0587@company.com
+EMP0349,Anil Kumar,39,Female,Sales,Sales Manager,Chennai,Unknown,7,2022-05-06,45000,4,2,No,No,anil.kumar0349@company.com
+EMP0244,Rohan Das,34,Female,IT,Software Engineer,Chennai,Unknown,5,2017-01-19,84500,5,4,No,No,rohan.das0244@company.com
+EMP0794,Diya Patel,34,Male,Finance,Accountant,Bengaluru,PhD,0,2023-07-06,112000,4,3,No,No,diya.patel0794@company.com
+EMP0088,Diya Mehta,21,Female,Sales,Sales Executive,Hyderabad,Bachelor's,0,2018-08-21,76500,2,4,Yes,No,diya.mehta0088@company.com
+EMP0752,Ananya Patel,21,Female,HR,HR Manager,Mumbai,High School,0,2017-10-09,31000,4,1,Yes,No,ananya.patel0752@company.com
+EMP0656,Siddharth Chowdary,33,Male,HR,HR Executive,Bengaluru,PhD,3,2018-04-03,83500,1,1,No,No,siddharth.chowdary0656@company.com
+EMP0935,Diya Rao,39,Male,Finance,Finance Manager,Bengaluru,High School,7,2016-05-17,44000,4,3,Yes,No,diya.rao0935@company.com
+EMP0779,Aarav Verma,21,Female,Operations,Operations Manager,Kolkata,Bachelor's,0,2019-12-24,28500,2,3,Yes,No,aarav.verma0779@company.com
+EMP0419,Arjun Chowdary,42,Female,Finance,Finance Manager,Pune,High School,1,2023-09-14,49500,1,2,No,No,arjun.chowdary0419@company.com
+EMP0289,Lakshmi Kumar,21,Male,Finance,Accountant,Hyderabad,Master's,0,2019-09-14,51500,4,4,No,Yes,lakshmi.kumar0289@company.com
+EMP0649,Suresh Gupta,21,Female,Finance,Finance Manager,Kolkata,Bachelor's,0,2015-04-23,99500,1,4,Yes,No,suresh.gupta0649@company.com
+EMP0167,Siddharth Patel,38,Male,HR,HR Manager,Delhi,Master's,7,2016-05-16,43000,4,4,Yes,No,siddharth.patel0167@company.com
+EMP0596,Isha Reddy,45,Male,Sales,Sales Manager,Pune,PhD,2,2018-11-13,47500,4,4,No,Yes,isha.reddy0596@company.com
+EMP0963,Suresh Kumar,48,Male,Marketing,Content Strategist,Mumbai,High School,16,2016-03-23,77500,1,1,No,Yes,suresh.kumar0963@company.com
+EMP0156,Diya Yadav,29,Male,IT,IT Manager,Delhi,Bachelor's,5,2017-05-28,159500,1,4,Yes,No,diya.yadav0156@company.com
+EMP0357,Anil Nair,34,Male,HR,HR Manager,Kolkata,Unknown,13,2024-03-31,72500,1,1,No,No,anil.nair0357@company.com
+EMP0382,Vijay Yadav,47,Female,IT,Software Engineer,Bengaluru,Bachelor's,0,2017-10-23,51500,2,1,No,No,vijay.yadav0382@company.com
+EMP0280,Kavya Nair,33,Female,IT,System Administrator,Hyderabad,Master's,3,2024-07-17,77500,2,1,Yes,Yes,kavya.nair0280@company.com
+EMP0127,Diya Reddy,32,Male,Finance,Financial Analyst,Chennai,PhD,0,2015-06-04,39500,4,1,No,No,diya.reddy0127@company.com
+EMP0708,Vivaan Iyer,25,Female,HR,HR Executive,Mumbai,Bachelor's,0,2023-10-16,61500,4,1,Yes,No,vivaan.iyer0708@company.com
+EMP0778,Ramesh Singh,31,Female,HR,HR Executive,Pune,High School,9,2023-01-05,29500,5,1,No,No,ramesh.singh0778@company.com
+EMP0023,Pooja Yadav,35,Male,Finance,Finance Manager,Mumbai,Master's,2,2023-03-12,119500,2,1,Yes,Yes,pooja.yadav0023@company.com
+EMP0617,Aarav Yadav,34,Male,Sales,Sales Manager,Hyderabad,PhD,4,2022-08-13,48500,5,1,Yes,Yes,aarav.yadav0617@company.com
+EMP0666,Anil Yadav,32,Female,IT,Data Analyst,Pune,Master's,11,2015-04-29,49500,5,1,No,Yes,anil.yadav0666@company.com
+EMP0283,Sneha Das,33,Male,IT,Data Analyst,Pune,Master's,1,2016-01-09,106500,3,2,Yes,No,sneha.das0283@company.com
+EMP0904,Suresh Reddy,39,Male,HR,HR Executive,Mumbai,Bachelor's,17,2022-08-27,54000,2,3,No,No,suresh.reddy0904@company.com
+EMP0472,Pooja Singh,33,Male,Finance,Accountant,Bengaluru,Master's,5,2018-09-21,52500,5,4,Yes,No,pooja.singh0472@company.com
+EMP0739,Divya Sharma,42,Female,Sales,Account Executive,Hyderabad,PhD,21,2023-06-08,51500,4,1,No,No,divya.sharma0739@company.com
+EMP0368,Ananya Sharma,21,Female,IT,System Administrator,Hyderabad,Bachelor's,0,2016-06-16,59000,1,2,No,No,ananya.sharma0368@company.com
+EMP0026,Ananya Das,43,Male,HR,Recruiter,Pune,Master's,0,2023-01-12,45500,3,3,Yes,No,ananya.das0026@company.com
+EMP0197,Sneha Das,24,Female,Operations,Logistics Coordinator,Kolkata,PhD,2,2022-03-30,92000,3,1,Yes,No,sneha.das0197@company.com
+EMP0065,Rohan Rao,40,Male,HR,HR Manager,Delhi,Master's,6,2015-02-27,68000,2,4,Yes,No,rohan.rao0065@company.com
+EMP0016,Siddharth Reddy,34,Female,Finance,Finance Manager,Delhi,Bachelor's,0,2020-01-24,45000,5,2,Yes,No,siddharth.reddy0016@company.com
+EMP0467,Harshitha Verma,28,Female,Finance,Accountant,Bengaluru,High School,5,2016-06-25,63500,4,4,Yes,No,harshitha.verma0467@company.com
+EMP0298,Divya Kumar,32,Male,HR,Recruiter,Hyderabad,Unknown,0,2018-07-27,80000,3,1,Yes,Yes,divya.kumar0298@company.com
+EMP0884,Anil Naidu,32,Female,HR,Recruiter,Mumbai,Unknown,0,2019-04-25,67000,2,1,No,No,anil.naidu0884@company.com
+EMP0622,Lakshmi Yadav,40,Female,IT,Software Engineer,Mumbai,Master's,6,2023-07-11,49000,4,4,No,No,lakshmi.yadav0622@company.com
+EMP0337,Rohan Singh,34,Male,Sales,Sales Executive,Chennai,Unknown,5,2017-07-07,72000,1,3,Yes,No,rohan.singh0337@company.com
+EMP0821,Anil Yadav,32,Male,IT,Software Engineer,Hyderabad,Master's,11,2018-01-25,159500,4,1,No,No,anil.yadav0821@company.com
+EMP0027,Arjun Reddy,35,Male,Sales,Sales Manager,Unknown,Master's,8,2021-12-19,89500,2,3,Yes,No,arjun.reddy0027@company.com
+EMP0589,Karthik Patel,23,Male,Operations,Logistics Coordinator,Mumbai,High School,2,2018-03-14,37500,1,3,Yes,No,karthik.patel0589@company.com
+EMP0044,Arjun Joshi,35,Male,HR,HR Executive,Mumbai,PhD,14,2022-05-11,67000,1,2,Yes,No,arjun.joshi0044@company.com
+EMP0498,Anil Gupta,34,Female,Operations,Operations Manager,Pune,Master's,0,2021-11-08,71000,1,1,No,No,anil.gupta0498@company.com
+EMP0793,Isha Joshi,28,Female,IT,IT Manager,Kolkata,Bachelor's,7,2019-03-28,60000,4,1,No,No,isha.joshi0793@company.com
+EMP0516,Pooja Chowdary,37,Male,Sales,Sales Manager,Mumbai,High School,2,2021-11-16,82500,4,1,Yes,No,pooja.chowdary0516@company.com
+EMP0981,Suresh Chowdary,37,Male,IT,Software Engineer,Hyderabad,PhD,1,2018-05-02,107500,1,2,No,Yes,suresh.chowdary0981@company.com
+EMP0562,Meera Gupta,35,Female,Sales,Sales Executive,Chennai,Bachelor's,11,2018-01-26,34000,4,2,Yes,No,meera.gupta0562@company.com
+EMP0918,Neha Das,36,Male,Operations,Operations Manager,Chennai,Bachelor's,5,2018-12-23,88500,1,2,No,No,neha.das0918@company.com
+EMP0455,Lakshmi Verma,21,Male,Operations,Operations Executive,Kolkata,Master's,0,2024-03-27,68000,1,2,Yes,No,lakshmi.verma0455@company.com
+EMP0388,Divya Gupta,32,Male,Operations,Operations Executive,Hyderabad,Bachelor's,0,2024-07-05,92000,2,2,No,No,divya.gupta0388@company.com
+EMP0072,Aditya Verma,36,Male,Operations,Operations Executive,Kolkata,Master's,14,2017-12-24,82500,5,3,No,No,aditya.verma0072@company.com
+EMP0543,Lakshmi Verma,30,Male,IT,IT Manager,Chennai,Master's,0,2019-04-14,121000,4,3,No,Yes,lakshmi.verma0543@company.com
+EMP0457,Anil Joshi,41,Male,Operations,Logistics Coordinator,Unknown,Bachelor's,5,2019-01-06,72000,5,4,No,No,anil.joshi0457@company.com
+EMP0634,Kavya Rao,27,Female,Operations,Logistics Coordinator,Pune,Bachelor's,6,2018-07-07,65000,1,2,No,No,kavya.rao0634@company.com
+EMP0432,Sneha Nair,32,Female,Marketing,Marketing Executive,Hyderabad,Master's,0,2015-04-28,64750,5,4,Yes,Yes,sneha.nair0432@company.com
+EMP0628,Siddharth Iyer,30,Male,IT,Software Engineer,Pune,High School,1,2022-06-01,69000,3,1,No,No,siddharth.iyer0628@company.com
+EMP0654,Isha Yadav,30,Male,Operations,Logistics Coordinator,Mumbai,Bachelor's,2,2019-11-18,79000,2,3,No,No,isha.yadav0654@company.com
+EMP0729,Rahul Das,28,Male,Operations,Logistics Coordinator,Kolkata,Master's,3,2021-10-18,39500,5,4,Yes,No,rahul.das0729@company.com
+EMP0265,Lakshmi Sharma,40,Female,HR,HR Manager,Bengaluru,Bachelor's,0,2022-02-26,61500,4,4,No,No,lakshmi.sharma0265@company.com
+EMP0317,Rahul Chowdary,35,Male,Operations,Operations Manager,Kolkata,PhD,1,2021-10-13,70000,4,3,Yes,Yes,rahul.chowdary0317@company.com
+EMP0897,Meera Gupta,48,Female,Marketing,Marketing Manager,Delhi,PhD,2,2018-06-07,79500,2,2,No,No,meera.gupta0897@company.com
+EMP0514,Isha Naidu,30,Female,HR,HR Manager,Mumbai,Bachelor's,0,2018-02-07,58000,3,1,Yes,Yes,isha.naidu0514@company.com
+EMP0535,Priya Joshi,22,Female,Finance,Finance Manager,Kolkata,Master's,1,2020-04-05,83500,3,2,Yes,No,priya.joshi0535@company.com
+EMP0830,Diya Patel,33,Male,Finance,Financial Analyst,Bengaluru,High School,12,2022-03-25,94500,5,2,No,No,diya.patel0830@company.com
+EMP0320,Divya Chowdary,41,Male,Operations,Operations Executive,Kolkata,PhD,20,2017-09-17,51000,5,3,No,No,divya.chowdary0320@company.com
+EMP0008,Neha Nair,35,Male,IT,IT Manager,Pune,PhD,3,2018-01-01,47500,4,4,Yes,No,neha.nair0008@company.com
+EMP0394,Meera Sharma,38,Male,Finance,Accountant,Delhi,Bachelor's,1,2021-08-16,48500,3,2,Yes,Yes,meera.sharma0394@company.com
+EMP0142,Divya Joshi,29,Male,HR,HR Executive,Kolkata,Master's,0,2021-02-25,81500,2,3,Yes,No,divya.joshi0142@company.com
+EMP0087,Siddharth Reddy,38,Female,HR,Recruiter,Delhi,High School,0,2022-09-04,80000,4,2,No,Yes,siddharth.reddy0087@company.com
+EMP0865,Arjun Sharma,44,Male,Finance,Financial Analyst,Bengaluru,Master's,15,2018-10-01,60500,3,3,Yes,No,arjun.sharma0865@company.com
+EMP0479,Diya Nair,40,Female,HR,Recruiter,Chennai,Bachelor's,1,2016-09-17,52000,2,2,Yes,No,diya.nair0479@company.com
+EMP0504,Aarav Naidu,21,Female,IT,System Administrator,Bengaluru,PhD,0,2020-09-06,105500,5,1,Yes,No,aarav.naidu0504@company.com
+EMP0754,Harshitha Yadav,33,Female,Marketing,Marketing Manager,Chennai,PhD,0,2020-06-02,80000,5,1,Yes,No,harshitha.yadav0754@company.com
+EMP0984,Vivaan Das,40,Male,Marketing,Marketing Manager,Hyderabad,High School,0,2021-05-05,91000,4,4,Yes,Yes,vivaan.das0984@company.com
+EMP0216,Sneha Rao,26,Female,HR,HR Executive,Delhi,Master's,5,2021-12-13,58000,4,4,Yes,No,sneha.rao0216@company.com
+EMP0581,Vivaan Mehta,21,Female,Sales,Sales Manager,Mumbai,Unknown,0,2019-02-06,55000,5,2,Yes,Yes,vivaan.mehta0581@company.com
+EMP0563,Divya Das,38,Male,HR,HR Executive,Delhi,PhD,1,2023-11-15,76000,1,1,Yes,No,divya.das0563@company.com
+EMP0399,Harshitha Patel,43,Male,Marketing,Marketing Manager,Kolkata,PhD,3,2023-06-09,38000,5,4,No,No,harshitha.patel0399@company.com
+EMP0926,Pooja Das,25,Male,Finance,Accountant,Mumbai,PhD,0,2017-07-01,101000,1,3,No,No,pooja.das0926@company.com
+EMP0669,Kavya Iyer,37,Male,Sales,Sales Executive,Delhi,Master's,8,2016-10-29,50000,4,4,No,No,kavya.iyer0669@company.com
+EMP0491,Anil Gupta,27,Male,Sales,Sales Manager,Delhi,High School,4,2018-08-20,69500,4,3,Yes,No,anil.gupta0491@company.com
+EMP0253,Suresh Joshi,21,Female,Finance,Accountant,Hyderabad,High School,0,2021-06-23,88500,1,4,No,No,suresh.joshi0253@company.com
+EMP0908,Suresh Patel,30,Male,Finance,Financial Analyst,Chennai,PhD,4,2023-07-23,109500,1,3,No,No,suresh.patel0908@company.com
+EMP0469,Meera Joshi,34,Female,Operations,Logistics Coordinator,Bengaluru,Bachelor's,0,2016-01-02,32500,3,3,Yes,No,meera.joshi0469@company.com
+EMP0915,Rahul Sharma,42,Female,IT,IT Manager,Bengaluru,Master's,14,2020-04-23,65500,2,1,Yes,Yes,rahul.sharma0915@company.com
+EMP0358,Rohan Yadav,45,Male,Finance,Finance Manager,Chennai,High School,6,2021-08-10,116000,5,4,No,No,rohan.yadav0358@company.com
+EMP0255,Ananya Nair,30,Female,HR,HR Manager,Bengaluru,Bachelor's,0,2024-04-01,40000,5,4,No,No,ananya.nair0255@company.com
+EMP0277,Sneha Sharma,21,Female,Sales,Sales Manager,Delhi,PhD,0,2015-04-08,40000,3,1,Yes,No,sneha.sharma0277@company.com
+EMP0179,Diya Iyer,25,Male,HR,HR Manager,Pune,PhD,1,2021-04-04,45000,3,4,No,Yes,diya.iyer0179@company.com
+EMP0282,Arjun Reddy,21,Male,Finance,Financial Analyst,Kolkata,Master's,0,2020-03-12,57500,5,1,Yes,No,arjun.reddy0282@company.com
+EMP0391,Aditya Rao,31,Female,Operations,Operations Manager,Mumbai,Unknown,0,2019-02-05,66000,3,3,No,Yes,aditya.rao0391@company.com
+EMP0509,Siddharth Mehta,33,Female,IT,IT Manager,Kolkata,Master's,6,2015-12-22,99500,2,3,Yes,No,siddharth.mehta0509@company.com
+EMP0750,Ramesh Gupta,48,Female,Finance,Accountant,Pune,Unknown,3,2019-02-23,103500,1,2,Yes,Yes,ramesh.gupta0750@company.com
+EMP0584,Karthik Iyer,33,Male,HR,HR Manager,Delhi,Bachelor's,4,2015-12-24,32500,3,1,Yes,No,karthik.iyer0584@company.com
+EMP0973,Ananya Mehta,36,Female,IT,IT Manager,Hyderabad,PhD,2,2024-10-28,103000,3,3,Yes,No,ananya.mehta0973@company.com
+EMP0130,Suresh Nair,30,Male,Operations,Logistics Coordinator,Bengaluru,Unknown,5,2015-08-03,80000,5,4,No,Yes,suresh.nair0130@company.com
+EMP0145,Lakshmi Sharma,44,Female,Sales,Account Executive,Kolkata,PhD,3,2021-02-06,57500,1,4,No,No,lakshmi.sharma0145@company.com
+EMP0961,Meera Nair,31,Male,Finance,Accountant,Hyderabad,Master's,5,2016-09-08,68500,3,1,Yes,No,meera.nair0961@company.com
+EMP0848,Pooja Mehta,45,Male,Operations,Operations Executive,Pune,High School,3,2023-01-04,54500,5,4,Yes,No,pooja.mehta0848@company.com
+EMP0646,Aarav Das,35,Female,Marketing,Marketing Executive,Bengaluru,High School,1,2024-08-13,60500,2,3,Yes,No,aarav.das0646@company.com
+EMP0716,Vivaan Nair,33,Male,HR,HR Manager,Delhi,High School,2,2019-07-27,66500,3,4,Yes,No,vivaan.nair0716@company.com
+EMP0768,Rahul Patel,40,Male,Finance,Finance Manager,Bengaluru,PhD,2,2015-10-09,80250,4,2,No,No,rahul.patel0768@company.com
+EMP0073,Kavya Rao,36,Female,Sales,Sales Manager,Hyderabad,High School,15,2022-09-21,44500,5,1,No,No,kavya.rao0073@company.com
+EMP0909,Ramesh Patel,33,Female,Finance,Financial Analyst,Bengaluru,Master's,7,2024-08-11,87500,3,1,No,No,ramesh.patel0909@company.com
